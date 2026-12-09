@@ -1,28 +1,14 @@
 package com.google.android.accessibility.talkback.actor;
 
-import com.google.android.accessibility.braille.brailledisplay.BrailleDisplay;
-import com.google.android.accessibility.utils.Supplier;
-
-/** Braille display action performer. */
+/** Braille display action performer. TalkBack Lite removes braille display support: no-op. */
 public class BrailleDisplayActor {
-  private final Supplier<BrailleDisplay> brailleDisplaySupplier;
-
-  public BrailleDisplayActor(Supplier<BrailleDisplay> brailleDisplaySupplier) {
-    this.brailleDisplaySupplier = brailleDisplaySupplier;
-  }
 
   /** Switches the braille display to on or off. */
-  public void switchBrailleDisplayOnOrOff() {
-    brailleDisplaySupplier.get().switchBrailleDisplayOnOrOff();
-  }
+  public void switchBrailleDisplayOnOrOff() {}
 
   /** Toggles the braille contracted mode to contracted or uncontracted. */
-  public void toggleBrailleContractedMode() {
-    brailleDisplaySupplier.get().toggleBrailleContractedMode();
-  }
+  public void toggleBrailleContractedMode() {}
 
   /** Toggles the braille on screen overlay to on or off. */
-  public void toggleBrailleOnScreenOverlay() {
-    brailleDisplaySupplier.get().toggleBrailleOnScreenOverlay();
-  }
+  public void toggleBrailleOnScreenOverlay() {}
 }
