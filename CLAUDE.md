@@ -36,10 +36,11 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
   - Signing reads the untracked `keystore.properties` in the repo root (keystore path, alias, passwords). The keystore is `/root/.android/talkback-lite-release.jks`, outside the repo. Without `keystore.properties` the release APK comes out unsigned.
   - R8 rules: `proguard-rules.pro`. TalkBack's own packages are kept whole for now (it uses reflection by method name); only libraries are shrunk.
   - Baseline release (issue #1, unmodified code): 55.4 MB (55,356,888 bytes), 91 locales, vs 69.7 MB for the phone debug APK.
+  - Spanish-only release (issue #2, `androidResources.localeFilters` in the root `build.gradle`): 30.4 MB (30,409,432 bytes), 3 locales (`es`, `es-419`, `es-US`) plus the default `values/`. 24.9 MB (45%) smaller than the #1 baseline.
 
 ## Conventions
 
-- Code, commits and issues are in English. The app's UI target language is Spanish (`es`, `es-rUS`).
+- Code, commits and issues are in English. The app's UI target language is Spanish (`es`, `es-419`, `es-rUS`).
 - Keep changes small and isolated so upstream updates can be merged later.
 - Never commit API keys or signing material: the repo is public. The Gemini key and `keystore.properties` stay untracked.
 
@@ -47,3 +48,4 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
 
 - It doesn't build natively on Windows (BRLTTY), so use WSL.
 - The clone in WSL is shallow (`--depth 1`).
+- TalkBack's Latin American Spanish is in `values-b+es+419`, not `es-rUS`. A locale filter of `es` alone drops it, so `b+es+419` is listed explicitly.
