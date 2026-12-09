@@ -21,3 +21,8 @@ build/
 proguard/build/
 talkback/build/
 utils/build/
+
+## local release signing (never commit)
+keystore.properties
+*.jks
+*.keystore
