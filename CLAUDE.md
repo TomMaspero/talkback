@@ -31,12 +31,17 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
   - Expect `BUILD SUCCESSFUL` in about 3 minutes, producing `build/outputs/apk/phone/debug/talkback-phone-debug.apk`.
   - Baseline, unmodified: 70 MB, 89 locales.
 - Phone flavor only: `gradle assemblePhoneDebug`.
+- Release build (phone only, R8 + resource shrinking, signed), from Windows PowerShell: `wsl -d Ubuntu-24.04 -u root -- bash -lc "cd /opt/build/talkback && gradle assemblePhoneRelease"`
+  - About 2.5 minutes, producing `build/outputs/apk/phone/release/talkback-phone-release.apk`.
+  - Signing reads the untracked `keystore.properties` in the repo root (keystore path, alias, passwords). The keystore is `/root/.android/talkback-lite-release.jks`, outside the repo. Without `keystore.properties` the release APK comes out unsigned.
+  - R8 rules: `proguard-rules.pro`. TalkBack's own packages are kept whole for now (it uses reflection by method name); only libraries are shrunk.
+  - Baseline release (issue #1, unmodified code): 55.4 MB (55,356,888 bytes), 91 locales, vs 69.7 MB for the phone debug APK.
 
 ## Conventions
 
 - Code, commits and issues are in English. The app's UI target language is Spanish (`es`, `es-rUS`).
 - Keep changes small and isolated so upstream updates can be merged later.
-- Never commit API keys: the repo is public. The Gemini key goes in an untracked local file.
+- Never commit API keys or signing material: the repo is public. The Gemini key and `keystore.properties` stay untracked.
 
 ## Known pitfalls
 
