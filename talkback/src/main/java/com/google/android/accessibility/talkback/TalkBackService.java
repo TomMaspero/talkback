@@ -92,13 +92,11 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.content.ContextCompat;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
-import com.google.android.accessibility.braille.brailledisplay.BrailleDisplay;
 import com.google.android.accessibility.braille.interfaces.BrailleImeForTalkBack;
 import com.google.android.accessibility.braille.interfaces.ScreenReaderActionPerformer;
 import com.google.android.accessibility.braille.interfaces.TalkBackForBrailleCommon;
 import com.google.android.accessibility.braille.interfaces.TalkBackForBrailleIme;
 import com.google.android.accessibility.braille.interfaces.TalkBackForBrailleIme.BrailleImeForTalkBackProvider;
-import com.google.android.accessibility.brailleime.BrailleIme;
 import com.google.android.accessibility.material.flags.MaterialFlags;
 import com.google.android.accessibility.talkback.Feedback.DeviceInfo.Action;
 import com.google.android.accessibility.talkback.PrimesController.TimerAction;
@@ -140,7 +138,6 @@ import com.google.android.accessibility.talkback.actor.voicecommands.VoiceComman
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.PeriodicDataProvider;
 import com.google.android.accessibility.talkback.braille.BrailleHelper;
 import com.google.android.accessibility.talkback.braille.TalkBackForBrailleCommonImpl;
-import com.google.android.accessibility.talkback.braille.TalkBackForBrailleDisplayImpl;
 import com.google.android.accessibility.talkback.braille.TalkBackForBrailleImeImpl;
 import com.google.android.accessibility.talkback.braille.TalkBackForBrailleImeImpl.TalkBackPrivateMethodProvider;
 import com.google.android.accessibility.talkback.compositor.Compositor;
@@ -725,7 +722,6 @@ public class TalkBackService extends AccessibilityServiceCompat
   private ProcessorEventQueue processorEventQueue;
   private ProcessorPhoneticLetters processorPhoneticLetters;
 
-  private BrailleDisplay brailleDisplay;
   private BrailleImeForTalkBackProvider brailleImeForTalkBackProvider;
 
   private GestureShortcutMapping gestureShortcutMapping;
@@ -1037,10 +1033,6 @@ public class TalkBackService extends AccessibilityServiceCompat
     accessibilityEventProcessor.onAccessibilityEvent(event, eventId);
     perf.onHandlerDone(eventId);
 
-    if (brailleDisplay != null) {
-      brailleDisplay.onAccessibilityEvent(event);
-    }
-
     // Re-apply diagnosis-mode logging, in case other accessibility-services changed the shared
     // log-level preference.
     enforceDiagnosisModeLogging();
@@ -1117,10 +1109,6 @@ public class TalkBackService extends AccessibilityServiceCompat
 
   /** Handles a key event and returns whether it should be considered consumed. */
   protected boolean onKeyEventInternal(KeyEvent keyEvent) {
-    if (brailleDisplay.onKeyEvent(keyEvent)) {
-      return true;
-    }
-
     int keyCode = keyEvent.getKeyCode();
     int keyAction = keyEvent.getAction();
 
@@ -2019,7 +2007,7 @@ public class TalkBackService extends AccessibilityServiceCompat
                 geminiActor,
                 new TouchLatencyAdjustor(this),
                 this::requestServiceFlag,
-                new BrailleDisplayActor(() -> brailleDisplay),
+                new BrailleDisplayActor(),
                 inputDeviceMonitor),
             proximitySensorMonitor,
             speechController,
@@ -2311,20 +2299,6 @@ public class TalkBackService extends AccessibilityServiceCompat
     TalkBackForBrailleCommon talkBackForBrailleCommon =
         new TalkBackForBrailleCommonImpl(this, pipeline.getFeedbackReturner());
 
-    brailleDisplay =
-        new BrailleDisplay(
-            this,
-            new TalkBackForBrailleDisplayImpl(
-                this,
-                pipeline.getFeedbackReturner(),
-                screenReaderActionPerformer,
-                speechController),
-            talkBackForBrailleCommon,
-            () ->
-                getBrailleImeForTalkBack() == null
-                    ? null
-                    : getBrailleImeForTalkBack().getBrailleImeForBrailleDisplay());
-
     TalkBackForBrailleIme talkBackForBrailleIme =
         new TalkBackForBrailleImeImpl(
             this,
@@ -2352,7 +2326,7 @@ public class TalkBackService extends AccessibilityServiceCompat
             selectorController);
     brailleImeForTalkBackProvider = talkBackForBrailleIme.getBrailleImeForTalkBackProvider();
 
-    BrailleIme.initialize(this, talkBackForBrailleIme, talkBackForBrailleCommon, brailleDisplay);
+    // TalkBack Lite: braille display and braille keyboard are removed, so BrailleIme is not set up.
     speechController.getFailoverTts().addListener(ttsLogger);
     analytics.onTalkBackServiceStarted();
     if (FeatureFlagReader.logEventBasedLatency(getBaseContext())) {
@@ -2386,18 +2360,10 @@ public class TalkBackService extends AccessibilityServiceCompat
   private final SelectorController.SelectorEventNotifier selectorEventNotifier =
       new SelectorEventNotifier() {
         @Override
-        public void onSelectorSettingAnnounced(CharSequence message) {
-          if (brailleDisplay != null) {
-            brailleDisplay.onReadingControlSettingsChanged(message);
-          }
-        }
+        public void onSelectorSettingAnnounced(CharSequence message) {}
 
         @Override
-        public void onSelectorGranularityAdjusted() {
-          if (brailleDisplay != null) {
-            brailleDisplay.onReadingControlValueChanged();
-          }
-        }
+        public void onSelectorGranularityAdjusted() {}
       };
 
   private final DimScreenNotifier dimScreenNotifier =
@@ -2637,7 +2603,6 @@ public class TalkBackService extends AccessibilityServiceCompat
     if (getBrailleImeForTalkBack() != null) {
       getBrailleImeForTalkBack().onTalkBackResumed();
     }
-    brailleDisplay.start();
 
     if (eventLatencyLogger != null) {
       Performance.getInstance().addLatencyTracker(eventLatencyLogger);
@@ -2762,7 +2727,6 @@ public class TalkBackService extends AccessibilityServiceCompat
     if (getBrailleImeForTalkBack() != null) {
       getBrailleImeForTalkBack().onTalkBackSuspended();
     }
-    brailleDisplay.stop();
     if (eventLatencyLogger != null) {
       Performance.getInstance().removeLatencyTracker(eventLatencyLogger);
       speechController.getFailoverTts().removeListener(eventLatencyLogger);

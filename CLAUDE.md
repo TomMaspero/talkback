@@ -18,14 +18,14 @@ A slimmed-down, Spanish-only build of Google's TalkBack 16.2, for a blind user o
 ## Architecture
 
 - Fork of `google/talkback` (public GitHub push 2026-03-18, `TfPu_release_16_2`). `upstream` is Google's repo (push disabled); `origin` is the fork.
-- Gradle modules: `talkback/` (the service, settings, Gemini, image captioning), `utils/` (shared, including `utils/ocr/OcrController` on ML Kit), `braille/` (braille keyboard and display; `braille/brltty` is native NDK code), `uiunderstanding/`, `material/`, `proguard/`. The root `build.gradle` assembles the app; flavors are `phone` and `wear`.
+- Gradle modules: `talkback/` (the service, settings, Gemini, image captioning), `utils/` (shared, including `utils/ocr/OcrController` on ML Kit), `braille/interfaces` (pure-Java interfaces still referenced by `talkback/braille/`; braille display, BRLTTY, the braille keyboard and liblouis were removed in #3), `uiunderstanding/`, `material/`, `proguard/`. The root `build.gradle` assembles the app; flavors are `phone` and `wear`.
 - Google's private parts are empty stand-ins: icon detection (`IconAnnotationsDetectorFactory` returns null), on-device image description (`ImageDescriptionProcessor`), and Gemini Nano (`AiCoreEndpoint`).
 - Cloud Gemini image description is real code (`actor/gemini/GeminiRestEndpoint`), but needs `GEMINI_API_KEY` (`talkback/build.gradle`) and a model name (`GeminiConfiguration.getGeminiModel`).
 - The app ID is `com.android.talkback`, so it installs alongside Play Store TalkBack (`com.google.android.marvin.talkback`).
 
 ## Commands
 
-Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17, Gradle 8.14.3, Android SDK 36, NDK 21.4.7075529, set up by `/etc/profile.d/android-build.sh`.
+Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17, Gradle 8.14.3, Android SDK 36, set up by `/etc/profile.d/android-build.sh`. NDK 21.4.7075529 is still installed there, but since #3 no module has native code, so the build no longer needs it.
 
 - Build, from Windows PowerShell: `wsl -d Ubuntu-24.04 -u root -- bash -lc "cd /opt/build/talkback && bash build.sh"`
   - Expect `BUILD SUCCESSFUL` in about 3 minutes, producing `build/outputs/apk/phone/debug/talkback-phone-debug.apk`.
@@ -37,6 +37,7 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
   - R8 rules: `proguard-rules.pro`. TalkBack's own packages are kept whole for now (it uses reflection by method name); only libraries are shrunk.
   - Baseline release (issue #1, unmodified code): 55.4 MB (55,356,888 bytes), 91 locales, vs 69.7 MB for the phone debug APK.
   - Spanish-only release (issue #2, `androidResources.localeFilters` in the root `build.gradle`): 30.4 MB (30,409,432 bytes), 3 locales (`es`, `es-419`, `es-US`) plus the default `values/`. 24.9 MB (45%) smaller than the #1 baseline.
+  - Without braille (issue #3: braille display, BRLTTY, braille keyboard and liblouis removed): 6.3 MB (6,330,001 bytes), 24.1 MB (79%) smaller than #2. Removing only the display and BRLTTY gave 22.0 MB; the keyboard's liblouis plus `libc++_shared` and its translation tables were most of the rest.
 
 ## Conventions
 
@@ -46,6 +47,6 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
 
 ## Known pitfalls
 
-- It doesn't build natively on Windows (BRLTTY), so use WSL.
+- Builds are only verified in WSL. The native BRLTTY/liblouis code that blocked native Windows builds is gone since #3, but a Windows build hasn't been tried.
 - The clone in WSL is shallow (`--depth 1`).
 - TalkBack's Latin American Spanish is in `values-b+es+419`, not `es-rUS`. A locale filter of `es` alone drops it, so `b+es+419` is listed explicitly.
