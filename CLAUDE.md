@@ -1,0 +1,44 @@
+# TalkBack Lite
+
+A slimmed-down, Spanish-only build of Google's TalkBack 16.2, for a blind user on an old, low-end Android 16 phone. It keeps OCR and optional Gemini image description, and replaces the unmaintained "Valyria" screen reader.
+
+<!-- tomtom:start -->
+<!-- Este bloque lo mantiene tomtom:setup. No se edita a mano: los cambios se pierden al actualizarlo. -->
+## Flujo de trabajo (TomTom's)
+
+- Repo `TomMaspero/talkback`, modo `code`, tablero: Project 7 (https://github.com/users/TomMaspero/projects/7).
+- Estados: Backlog → Ready → In progress → In review → Done.
+- Un issue por sesión. Se refina (`tomtom:refine`) antes de implementar (`tomtom:implement`), por defecto en sesiones distintas, y se revisa con `tomtom:review`.
+- El issue refinado se sostiene solo: si la implementación pregunta algo ya decidido, el refinamiento quedó corto.
+- Lo que aparece durante la implementación va como issue nuevo a Backlog; no agranda el issue actual.
+- Las decisiones transversales van a un ADR en `docs/decisions/`; lo aprendido vuelve a este archivo.
+- La config del flujo (IDs del Project) está en `.claude/tomtom.json`.
+<!-- tomtom:end -->
+
+## Architecture
+
+- Fork of `google/talkback` (public GitHub push 2026-03-18, `TfPu_release_16_2`). `upstream` is Google's repo (push disabled); `origin` is the fork.
+- Gradle modules: `talkback/` (the service, settings, Gemini, image captioning), `utils/` (shared, including `utils/ocr/OcrController` on ML Kit), `braille/` (braille keyboard and display; `braille/brltty` is native NDK code), `uiunderstanding/`, `material/`, `proguard/`. The root `build.gradle` assembles the app; flavors are `phone` and `wear`.
+- Google's private parts are empty stand-ins: icon detection (`IconAnnotationsDetectorFactory` returns null), on-device image description (`ImageDescriptionProcessor`), and Gemini Nano (`AiCoreEndpoint`).
+- Cloud Gemini image description is real code (`actor/gemini/GeminiRestEndpoint`), but needs `GEMINI_API_KEY` (`talkback/build.gradle`) and a model name (`GeminiConfiguration.getGeminiModel`).
+- The app ID is `com.android.talkback`, so it installs alongside Play Store TalkBack (`com.google.android.marvin.talkback`).
+
+## Commands
+
+Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17, Gradle 8.14.3, Android SDK 36, NDK 21.4.7075529, set up by `/etc/profile.d/android-build.sh`.
+
+- Build, from Windows PowerShell: `wsl -d Ubuntu-24.04 -u root -- bash -lc "cd /opt/build/talkback && bash build.sh"`
+  - Expect `BUILD SUCCESSFUL` in about 3 minutes, producing `build/outputs/apk/phone/debug/talkback-phone-debug.apk`.
+  - Baseline, unmodified: 70 MB, 89 locales.
+- Phone flavor only: `gradle assemblePhoneDebug`.
+
+## Conventions
+
+- Code, commits and issues are in English. The app's UI target language is Spanish (`es`, `es-rUS`).
+- Keep changes small and isolated so upstream updates can be merged later.
+- Never commit API keys: the repo is public. The Gemini key goes in an untracked local file.
+
+## Known pitfalls
+
+- It doesn't build natively on Windows (BRLTTY), so use WSL.
+- The clone in WSL is shallow (`--depth 1`).
