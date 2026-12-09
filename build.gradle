@@ -49,6 +49,12 @@ android {
         testInstrumentationRunner 'android.test.InstrumentationTestRunner'
         multiDexEnabled true
     }
+    // Spanish-only build (#2): keep es, es-rUS and es-419 (b+es+419, where TalkBack's Latin
+    // American strings live) plus the default values/ fallback, for the app, its modules and
+    // its libraries.
+    androidResources {
+        localeFilters += ['es', 'es-rUS', 'b+es+419']
+    }
     packagingOptions {
         exclude 'LICENSE'
         exclude 'README'
