@@ -1,0 +1,1 @@
+         1796925052.125   638   672 I ActivityManager: Start proc 19245:com.ar.android.accessibility.valyria/u0a217 for service {com.ar.android.accessibility.valyria/com.ar.android.accessibility.valyria.TalkBackService}
