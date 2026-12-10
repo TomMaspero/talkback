@@ -123,9 +123,11 @@
         android:title="@string/title_pref_category_tutorial" />
     <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_help_and_feedback_key"
+        app:isPreferenceVisible="false"
         android:title="@string/title_pref_help_and_feedback" />
     <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_gup_key"
+        app:isPreferenceVisible="false"
         android:summary="@string/subtitle_pref_gup"
         android:title="@string/title_pref_gup" />
   </com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory>

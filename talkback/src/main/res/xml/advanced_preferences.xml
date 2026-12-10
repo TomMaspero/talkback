@@ -67,6 +67,7 @@
       android:title="@string/title_pref_category_others">
     <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_play_store_key"
+        app:isPreferenceVisible="false"
         android:title="@string/title_pref_play_store" />
     <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
         android:fragment="com.google.android.accessibility.talkback.preference.base.DeveloperPrefFragment"
@@ -75,9 +76,11 @@
         app:allowDividerAbove="true"/>
     <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_policy_key"
+        app:isPreferenceVisible="false"
         android:title="@string/title_pref_show_privacy_policy"/>
     <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
         android:key="@string/pref_show_tos_key"
+        app:isPreferenceVisible="false"
         android:title="@string/title_pref_show_tos"/>
   </com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory>
 </PreferenceScreen>

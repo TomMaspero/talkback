@@ -38,6 +38,7 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
   - Baseline release (issue #1, unmodified code): 55.4 MB (55,356,888 bytes), 91 locales, vs 69.7 MB for the phone debug APK.
   - Spanish-only release (issue #2, `androidResources.localeFilters` in the root `build.gradle`): 30.4 MB (30,409,432 bytes), 3 locales (`es`, `es-419`, `es-US`) plus the default `values/`. 24.9 MB (45%) smaller than the #1 baseline.
   - Without braille (issue #3: braille display, BRLTTY, braille keyboard and liblouis removed): 6.3 MB (6,330,001 bytes), 24.1 MB (79%) smaller than #2. Removing only the display and BRLTTY gave 22.0 MB; the keyboard's liblouis plus `libc++_shared` and its translation tables were most of the rest.
+  - Help/feedback hidden (issue #4): 6.3 MB (6,330,081 bytes), +80 bytes vs #3. Only XML attributes changed.
 
 ## Conventions
 
@@ -49,4 +50,6 @@ Builds run in WSL (Ubuntu 24.04), in `/opt/build/talkback`. Environment: JDK 17,
 
 - Builds are only verified in WSL. The native BRLTTY/liblouis code that blocked native Windows builds is gone since #3, but a Windows build hasn't been tried.
 - The clone in WSL is shallow (`--depth 1`).
+- Analytics is already inert in the open-source drop: `TalkBackAnalyticsImpl` and `PrimesController` are empty stubs and no Clearcut/Firebase/Primes library is a dependency. Only Gemini (`GeminiRestRequestPerformer`, Volley) and ML Kit OCR (Play services) use the network. Play Core is only `SplitCompatApplication`.
+- Google-linked settings entries (Help & feedback, Google Disability support, Play Store, Privacy policy, Terms of service) are hidden with `app:isPreferenceVisible="false"` in `talkback/src/main/res/xml/` (issue #4); their Java handlers stay and null-check. On an upstream merge, keep those attributes.
 - TalkBack's Latin American Spanish is in `values-b+es+419`, not `es-rUS`. A locale filter of `es` alone drops it, so `b+es+419` is listed explicitly.
