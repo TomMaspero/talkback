@@ -1,0 +1,541 @@
+--------- beginning of main
+         1796946004.699  6218  6218 I TBLAT   : 5557960 ev_in type=0x400000 et=5557957
+         1796946004.707  6218  6218 I TBLAT   : 5557968 ev_out type=0x400000
+         1796946004.707  6218  6218 I TBLAT   : 5557968 ev_in type=0x400000 et=5557957
+         1796946004.707  6218  6218 I TBLAT   : 5557968 ev_out type=0x400000
+         1796946004.728  6218  6218 I TBLAT   : 5557990 ev_in type=0x10000 et=5557974
+         1796946004.729  6218  6218 I TBLAT   : 5557990 ev_out type=0x10000
+         1796946005.332  6218  6218 I TBLAT   : 5558592 ev_in type=0x20 et=5558075
+         1796946005.349  6218  6218 I TBLAT   : 5558611 ev_out type=0x20
+         1796946006.381  6218  6218 I TBLAT   : 5559631 ev_in type=0x800 et=5559623
+         1796946006.801  6218  6218 I TBLAT   : 5560062 ev_out type=0x800
+         1796946006.805  6218  6218 I TBLAT   : 5560066 ev_in type=0x800 et=5559656
+         1796946007.253  6218  6218 I TBLAT   : 5560514 ev_out type=0x800
+         1796946007.253  6218  6218 I TBLAT   : 5560514 ev_in type=0x20 et=5559656
+         1796946007.268  6218  6218 I TBLAT   : 5560530 ev_out type=0x20
+         1796946007.269  6218  6218 I TBLAT   : 5560530 ev_in type=0x400000 et=5559806
+         1796946007.270  6218  6218 I TBLAT   : 5560531 ev_out type=0x400000
+         1796946007.270  6218  6218 I TBLAT   : 5560531 ev_in type=0x400000 et=5559808
+         1796946007.271  6218  6218 I TBLAT   : 5560532 ev_out type=0x400000
+         1796946007.271  6218  6218 I TBLAT   : 5560532 ev_in type=0x400000 et=5559856
+         1796946007.271  6218  6218 I TBLAT   : 5560532 ev_out type=0x400000
+         1796946007.601  6218  6218 I TBLAT   : 5560862 ev_in type=0x800 et=5560073
+         1796946007.611  6218  6218 I TBLAT   : 5560872 ev_out type=0x800
+         1796946007.611  6218  6218 I TBLAT   : 5560872 ev_in type=0x20 et=5560073
+         1796946007.617  6218  6218 I TBLAT   : 5560878 ev_out type=0x20
+         1796946007.617  6218  6218 I TBLAT   : 5560878 ev_in type=0x400000 et=5560076
+         1796946007.617  6218  6218 I TBLAT   : 5560878 ev_out type=0x400000
+         1796946007.618  6218  6218 I TBLAT   : 5560879 ev_in type=0x400000 et=5560178
+         1796946007.618  6218  6218 I TBLAT   : 5560879 ev_out type=0x400000
+         1796946007.676  6218  6218 I TBLAT   : 5560937 speak_in id=talkback_4 len=8 flush=false text=Settings
+         1796946007.676  6218  6218 I TBLAT   : 5560937 flush_done id=talkback_4
+         1796946007.684  6218  6218 I TBLAT   : 5560945 speak_out id=talkback_4
+         1796946008.027  6218  6218 I TBLAT   : 5561288 a11yfocus_req
+         1796946008.040  6218  6218 I TBLAT   : 5561301 a11yfocus_done result=true
+         1796946008.099  6218  6218 I TBLAT   : 5561359 ev_in type=0x800 et=5560831
+         1796946008.103  6218  6218 I TBLAT   : 5561364 ev_out type=0x800
+         1796946008.105  6218  6218 I TBLAT   : 5561366 ev_in type=0x1000 et=5560872
+         1796946008.105  6218  6218 I TBLAT   : 5561366 ev_out type=0x1000
+         1796946008.107  6218  6218 I TBLAT   : 5561368 ev_in type=0x400000 et=5561314
+         1796946008.107  6218  6218 I TBLAT   : 5561368 ev_out type=0x400000
+         1796946008.107  6218  6218 I TBLAT   : 5561368 ev_in type=0x8000 et=5561299
+         1796946008.220  6218  6304 I TBLAT   : 5561481 tts_start id=talkback_4
+         1796946008.224  6218  6304 I TBLAT   : 5561486 tts_audio id=talkback_4
+         1796946008.337  6218  6218 I TBLAT   : 5561598 ev_out type=0x8000
+         1796946008.349  6218  6218 I TBLAT   : 5561610 ev_in type=0x800 et=5561474
+         1796946008.378  6218  6218 I TBLAT   : 5561640 ev_out type=0x800
+         1796946008.379  6218  6218 I TBLAT   : 5561640 ev_in type=0x800 et=5561630
+         1796946008.414  6218  6218 I TBLAT   : 5561675 ev_out type=0x800
+         1796946009.200  6218  6304 I TBLAT   : 5562461 speak_in id=talkback_5 len=15 flush=true text=Search Settings
+         1796946009.200  6218  6304 I TBLAT   : 5562461 flush_done id=talkback_5
+         1796946009.214  6218  6304 I TBLAT   : 5562475 speak_out id=talkback_5
+         1796946009.317  6218  6304 I TBLAT   : 5562578 tts_audio id=talkback_5
+         1796946009.318  6218  6322 I TBLAT   : 5562579 tts_start id=talkback_5
+         1796946010.917  6218  6218 I TBLAT   : 5564178 speak_in id=talkback_6 len=22 flush=false text=Double-tap to activate
+         1796946010.917  6218  6218 I TBLAT   : 5564178 flush_done id=talkback_6
+         1796946010.918  6218  6218 I TBLAT   : 5564179 speak_out id=talkback_6
+         1796946010.985  6218  6308 I TBLAT   : 5564246 tts_audio id=talkback_6
+         1796946010.986  6218  6308 I TBLAT   : 5564247 tts_start id=talkback_6
+         1796946012.844  6218  6218 I TBLAT   : 5566093 ev_in type=0x8 et=5566051
+         1796946012.918  6218  6218 I TBLAT   : 5566179 ev_out type=0x8
+         1796946012.935  6218  6218 I TBLAT   : 5566196 speak_in id=talkback_7 len=15 flush=true text=Search Settings
+         1796946012.935  6218  6218 I TBLAT   : 5566196 flush_done id=talkback_7
+         1796946012.938  6218  6218 I TBLAT   : 5566199 speak_out id=talkback_7
+         1796946012.955  6218  6231 I TBLAT   : 5566217 tts_audio id=talkback_7
+         1796946012.956  6218  6231 I TBLAT   : 5566217 tts_start id=talkback_7
+         1796946013.823  6218  6218 I TBLAT   : 5567084 ev_in type=0x800 et=5567083
+         1796946013.823  6218  6218 I TBLAT   : 5567084 ev_out type=0x800
+         1796946015.437  6218  6218 I TBLAT   : 5568698 ev_in type=0x800 et=5568672
+         1796946015.442  6218  6218 I TBLAT   : 5568704 ev_out type=0x800
+         1796946015.452  6218  6218 I TBLAT   : 5568714 ev_in type=0x8 et=5568673
+         1796946015.488  6218  6218 I TBLAT   : 5568749 ev_out type=0x8
+         1796946018.024  6218  6218 I TBLAT   : 5571285 ev_in type=0x800 et=5571269
+         1796946018.024  6218  6218 I TBLAT   : 5571285 ev_out type=0x800
+         1796946018.049  6218  6218 I TBLAT   : 5571310 ev_in type=0x8 et=5571271
+         1796946018.051  6218  6218 I TBLAT   : 5571312 a11yfocus_req
+         1796946018.055  6218  6218 I TBLAT   : 5571316 a11yfocus_done result=true
+         1796946018.137  6218  6218 I TBLAT   : 5571399 ev_out type=0x8
+         1796946018.149  6218  6218 I TBLAT   : 5571410 speak_in id=talkback_8 len=30 flush=true text=Google, Services & preferences
+         1796946018.149  6218  6218 I TBLAT   : 5571410 flush_done id=talkback_8
+         1796946018.155  6218  6218 I TBLAT   : 5571416 speak_out id=talkback_8
+         1796946018.155  6218  6218 I TBLAT   : 5571416 ev_in type=0x10000 et=5571314
+         1796946018.155  6218  6218 I TBLAT   : 5571416 ev_out type=0x10000
+         1796946018.155  6218  6218 I TBLAT   : 5571416 ev_in type=0x8000 et=5571315
+         1796946018.353  6218  6218 I TBLAT   : 5571614 ev_out type=0x8000
+         1796946018.386  6218  6218 I TBLAT   : 5571646 speak_in id=talkback_9 len=58 flush=true text=Google, Services & preferences, 2 of 26, In list, 26 items
+         1796946018.386  6218  6218 I TBLAT   : 5571647 flush_done id=talkback_9
+         1796946018.390  6218  6218 I TBLAT   : 5571651 speak_out id=talkback_9
+         1796946018.721  6218  6304 I TBLAT   : 5571982 tts_audio id=talkback_9
+         1796946018.724  6218  6308 I TBLAT   : 5571985 tts_start id=talkback_9
+         1796946020.612  6218  6218 I TBLAT   : 5573873 ev_in type=0x800 et=5573853
+         1796946020.613  6218  6218 I TBLAT   : 5573874 ev_out type=0x800
+         1796946020.624  6218  6218 I TBLAT   : 5573885 ev_in type=0x8 et=5573863
+         1796946020.633  6218  6218 I TBLAT   : 5573894 a11yfocus_req
+         1796946020.635  6218  6218 I TBLAT   : 5573896 a11yfocus_done result=true
+         1796946020.666  6218  6218 I TBLAT   : 5573927 ev_out type=0x8
+         1796946020.668  6218  6218 I TBLAT   : 5573929 speak_in id=talkback_10 len=42 flush=true text=Network & internet, Mobile, Wi‑Fi, hotspot
+         1796946020.668  6218  6218 I TBLAT   : 5573929 flush_done id=talkback_10
+         1796946020.676  6218  6218 I TBLAT   : 5573937 speak_out id=talkback_10
+         1796946020.677  6218  6218 I TBLAT   : 5573938 ev_in type=0x10000 et=5573895
+         1796946020.678  6218  6218 I TBLAT   : 5573939 ev_out type=0x10000
+         1796946020.681  6218  6218 I TBLAT   : 5573942 ev_in type=0x8000 et=5573896
+         1796946020.699  6218  6218 I TBLAT   : 5573960 ev_out type=0x8000
+         1796946020.718  6218  6218 I TBLAT   : 5573978 speak_in id=talkback_11 len=51 flush=true text=Network & internet, Mobile, Wi‑Fi, hotspot, 4 of 26
+         1796946020.718  6218  6218 I TBLAT   : 5573979 flush_done id=talkback_11
+         1796946020.721  6218  6218 I TBLAT   : 5573982 speak_out id=talkback_11
+         1796946020.883  6218  6304 I TBLAT   : 5574144 tts_start id=talkback_11
+         1796946020.888  6218  6304 I TBLAT   : 5574149 tts_audio id=talkback_11
+         1796946023.177  6218  6218 I TBLAT   : 5576438 ev_in type=0x800 et=5576424
+         1796946023.177  6218  6218 I TBLAT   : 5576438 ev_out type=0x800
+         1796946023.194  6218  6218 I TBLAT   : 5576455 ev_in type=0x8 et=5576425
+         1796946023.198  6218  6218 I TBLAT   : 5576459 a11yfocus_req
+         1796946023.199  6218  6218 I TBLAT   : 5576460 a11yfocus_done result=true
+         1796946023.209  6218  6218 I TBLAT   : 5576470 ev_out type=0x8
+         1796946023.210  6218  6218 I TBLAT   : 5576471 speak_in id=talkback_12 len=37 flush=true text=Connected devices, Bluetooth, pairing
+         1796946023.210  6218  6218 I TBLAT   : 5576471 flush_done id=talkback_12
+         1796946023.215  6218  6218 I TBLAT   : 5576476 speak_out id=talkback_12
+         1796946023.215  6218  6218 I TBLAT   : 5576476 ev_in type=0x10000 et=5576460
+         1796946023.215  6218  6218 I TBLAT   : 5576476 ev_out type=0x10000
+         1796946023.228  6218  6218 I TBLAT   : 5576489 ev_in type=0x8000 et=5576460
+         1796946023.230  6218  6218 I TBLAT   : 5576491 ev_out type=0x8000
+         1796946023.233  6218  6218 I TBLAT   : 5576494 speak_in id=talkback_13 len=46 flush=true text=Connected devices, Bluetooth, pairing, 5 of 26
+         1796946023.233  6218  6218 I TBLAT   : 5576494 flush_done id=talkback_13
+         1796946023.234  6218  6218 I TBLAT   : 5576495 speak_out id=talkback_13
+         1796946023.564  6218  6304 I TBLAT   : 5576825 tts_audio id=talkback_13
+         1796946023.565  6218  6230 I TBLAT   : 5576826 tts_start id=talkback_13
+         1796946025.759  6218  6218 I TBLAT   : 5579020 ev_in type=0x800 et=5579005
+         1796946025.759  6218  6218 I TBLAT   : 5579020 ev_out type=0x800
+         1796946025.778  6218  6218 I TBLAT   : 5579039 ev_in type=0x8 et=5579005
+         1796946025.781  6218  6218 I TBLAT   : 5579042 a11yfocus_req
+         1796946025.783  6218  6218 I TBLAT   : 5579044 a11yfocus_done result=true
+         1796946025.797  6218  6218 I TBLAT   : 5579058 ev_out type=0x8
+         1796946025.798  6218  6218 I TBLAT   : 5579059 speak_in id=talkback_14 len=42 flush=true text=Apps, Assistant, recent apps, default apps
+         1796946025.798  6218  6218 I TBLAT   : 5579059 flush_done id=talkback_14
+         1796946025.810  6218  6218 I TBLAT   : 5579071 speak_out id=talkback_14
+         1796946025.810  6218  6218 I TBLAT   : 5579071 ev_in type=0x10000 et=5579043
+         1796946025.810  6218  6218 I TBLAT   : 5579071 ev_out type=0x10000
+         1796946025.819  6218  6218 I TBLAT   : 5579080 ev_in type=0x8000 et=5579044
+         1796946025.832  6218  6218 I TBLAT   : 5579093 ev_out type=0x8000
+         1796946025.840  6218  6218 I TBLAT   : 5579102 speak_in id=talkback_15 len=51 flush=true text=Apps, Assistant, recent apps, default apps, 7 of 26
+         1796946025.840  6218  6218 I TBLAT   : 5579102 flush_done id=talkback_15
+         1796946025.870  6218  6218 I TBLAT   : 5579131 speak_out id=talkback_15
+         1796946026.055  6218  6322 I TBLAT   : 5579316 tts_audio id=talkback_15
+         1796946026.062  6218  6322 I TBLAT   : 5579323 tts_start id=talkback_15
+         1796946028.307  6218  6218 I TBLAT   : 5581568 ev_in type=0x800 et=5581550
+         1796946028.307  6218  6218 I TBLAT   : 5581568 ev_out type=0x800
+         1796946028.326  6218  6218 I TBLAT   : 5581587 ev_in type=0x8 et=5581552
+         1796946028.335  6218  6218 I TBLAT   : 5581596 a11yfocus_req
+         1796946028.337  6218  6218 I TBLAT   : 5581598 a11yfocus_done result=true
+         1796946028.343  6218  6218 I TBLAT   : 5581604 ev_out type=0x8
+         1796946028.348  6218  6218 I TBLAT   : 5581609 speak_in id=talkback_16 len=50 flush=true text=Notifications, Notification history, conversations
+         1796946028.348  6218  6218 I TBLAT   : 5581609 flush_done id=talkback_16
+         1796946028.352  6218  6218 I TBLAT   : 5581613 speak_out id=talkback_16
+         1796946028.352  6218  6218 I TBLAT   : 5581613 ev_in type=0x10000 et=5581597
+         1796946028.352  6218  6218 I TBLAT   : 5581613 ev_out type=0x10000
+         1796946028.361  6218  6218 I TBLAT   : 5581622 ev_in type=0x8000 et=5581598
+         1796946028.366  6218  6218 I TBLAT   : 5581627 ev_out type=0x8000
+         1796946028.377  6218  6218 I TBLAT   : 5581638 speak_in id=talkback_17 len=59 flush=true text=Notifications, Notification history, conversations, 8 of 26
+         1796946028.377  6218  6218 I TBLAT   : 5581638 flush_done id=talkback_17
+         1796946028.380  6218  6218 I TBLAT   : 5581641 speak_out id=talkback_17
+         1796946028.668  6218  6230 I TBLAT   : 5581929 tts_audio id=talkback_17
+         1796946028.669  6218  6308 I TBLAT   : 5581930 tts_start id=talkback_17
+         1796946030.843  6218  6218 I TBLAT   : 5584105 ev_in type=0x800 et=5584081
+         1796946030.844  6218  6218 I TBLAT   : 5584105 ev_out type=0x800
+         1796946030.851  6218  6218 I TBLAT   : 5584111 ev_in type=0x8 et=5584083
+         1796946030.852  6218  6218 I TBLAT   : 5584114 a11yfocus_req
+         1796946030.853  6218  6218 I TBLAT   : 5584114 a11yfocus_done result=true
+         1796946030.861  6218  6218 I TBLAT   : 5584122 ev_out type=0x8
+         1796946030.862  6218  6218 I TBLAT   : 5584123 speak_in id=talkback_18 len=37 flush=true text=Sound & vibration, Volume and haptics
+         1796946030.862  6218  6218 I TBLAT   : 5584123 flush_done id=talkback_18
+         1796946030.869  6218  6218 I TBLAT   : 5584130 speak_out id=talkback_18
+         1796946030.869  6218  6218 I TBLAT   : 5584130 ev_in type=0x10000 et=5584114
+         1796946030.869  6218  6218 I TBLAT   : 5584130 ev_out type=0x10000
+         1796946030.878  6218  6218 I TBLAT   : 5584139 ev_in type=0x8000 et=5584114
+         1796946030.882  6218  6218 I TBLAT   : 5584143 ev_out type=0x8000
+         1796946030.886  6218  6218 I TBLAT   : 5584147 speak_in id=talkback_19 len=46 flush=true text=Sound & vibration, Volume and haptics, 9 of 26
+         1796946030.886  6218  6218 I TBLAT   : 5584147 flush_done id=talkback_19
+         1796946030.886  6218  6218 I TBLAT   : 5584147 speak_out id=talkback_19
+         1796946031.041  6218  6543 I TBLAT   : 5584302 tts_audio id=talkback_19
+         1796946031.044  6218  6230 I TBLAT   : 5584305 tts_start id=talkback_19
+         1796946033.378  6218  6218 I TBLAT   : 5586639 ev_in type=0x800 et=5586617
+         1796946033.378  6218  6218 I TBLAT   : 5586639 ev_out type=0x800
+         1796946033.378  6218  6218 I TBLAT   : 5586639 ev_in type=0x800 et=5586623
+         1796946033.394  6218  6218 I TBLAT   : 5586655 ev_out type=0x800
+         1796946033.394  6218  6218 I TBLAT   : 5586655 ev_in type=0x8 et=5586623
+         1796946033.400  6218  6218 I TBLAT   : 5586662 a11yfocus_req
+         1796946033.402  6218  6218 I TBLAT   : 5586663 a11yfocus_done result=true
+         1796946033.436  6218  6218 I TBLAT   : 5586698 ev_out type=0x8
+         1796946033.437  6218  6218 I TBLAT   : 5586698 speak_in id=talkback_20 len=39 flush=true text=Modes, Do Not Disturb, Bedtime, Driving
+         1796946033.437  6218  6218 I TBLAT   : 5586698 flush_done id=talkback_20
+         1796946033.442  6218  6218 I TBLAT   : 5586703 speak_out id=talkback_20
+         1796946033.442  6218  6218 I TBLAT   : 5586703 ev_in type=0x10000 et=5586662
+         1796946033.442  6218  6218 I TBLAT   : 5586703 ev_out type=0x10000
+         1796946033.447  6218  6218 I TBLAT   : 5586708 ev_in type=0x8000 et=5586662
+         1796946033.458  6218  6218 I TBLAT   : 5586720 ev_out type=0x8000
+         1796946033.462  6218  6218 I TBLAT   : 5586723 speak_in id=talkback_21 len=49 flush=true text=Modes, Do Not Disturb, Bedtime, Driving, 10 of 26
+         1796946033.462  6218  6218 I TBLAT   : 5586723 flush_done id=talkback_21
+         1796946033.487  6218  6218 I TBLAT   : 5586748 speak_out id=talkback_21
+         1796946033.487  6218  6218 I TBLAT   : 5586748 ev_in type=0x1000 et=5586724
+         1796946033.498  6218  6218 I TBLAT   : 5586759 ev_out type=0x1000
+         1796946033.729  6218  6230 I TBLAT   : 5586990 tts_audio id=talkback_21
+         1796946033.739  6218  6556 I TBLAT   : 5587000 tts_start id=talkback_21
+         1796946035.907  6218  6218 I TBLAT   : 5589168 ev_in type=0x800 et=5589156
+         1796946035.907  6218  6218 I TBLAT   : 5589168 ev_out type=0x800
+         1796946035.907  6218  6218 I TBLAT   : 5589169 ev_in type=0x800 et=5589157
+         1796946035.935  6218  6218 I TBLAT   : 5589196 ev_out type=0x800
+         1796946035.935  6218  6218 I TBLAT   : 5589196 ev_in type=0x8 et=5589157
+         1796946035.942  6218  6218 I TBLAT   : 5589203 a11yfocus_req
+         1796946035.948  6218  6218 I TBLAT   : 5589209 a11yfocus_done result=true
+         1796946035.949  6218  6218 I TBLAT   : 5589210 ev_out type=0x8
+         1796946035.950  6218  6218 I TBLAT   : 5589211 speak_in id=talkback_22 len=45 flush=true text=Display & touch, Dark theme, font size, touch
+         1796946035.950  6218  6218 I TBLAT   : 5589211 flush_done id=talkback_22
+         1796946035.953  6218  6218 I TBLAT   : 5589214 speak_out id=talkback_22
+         1796946035.962  6218  6218 I TBLAT   : 5589223 ev_in type=0x10000 et=5589208
+         1796946035.962  6218  6218 I TBLAT   : 5589223 ev_out type=0x10000
+         1796946035.988  6218  6218 I TBLAT   : 5589249 ev_in type=0x8000 et=5589208
+         1796946036.001  6218  6218 I TBLAT   : 5589262 ev_out type=0x8000
+         1796946036.001  6218  6218 I TBLAT   : 5589263 ev_in type=0x1000 et=5589261
+         1796946036.025  6218  6218 I TBLAT   : 5589286 ev_out type=0x1000
+         1796946036.026  6218  6308 I TBLAT   : 5589287 tts_start id=talkback_22
+         1796946036.030  6218  6308 I TBLAT   : 5589291 tts_audio id=talkback_22
+         1796946036.070  6218  6218 I TBLAT   : 5589331 speak_in id=talkback_23 len=55 flush=true text=Display & touch, Dark theme, font size, touch, 11 of 26
+         1796946036.070  6218  6218 I TBLAT   : 5589331 flush_done id=talkback_23
+         1796946036.077  6218  6218 I TBLAT   : 5589338 speak_out id=talkback_23
+         1796946036.143  6218  6308 I TBLAT   : 5589404 tts_start id=talkback_23
+         1796946036.144  6218  6308 I TBLAT   : 5589405 tts_audio id=talkback_23
+         1796946038.461  6218  6218 I TBLAT   : 5591722 ev_in type=0x800 et=5591703
+         1796946038.461  6218  6218 I TBLAT   : 5591722 ev_out type=0x800
+         1796946038.461  6218  6218 I TBLAT   : 5591722 ev_in type=0x800 et=5591703
+         1796946038.486  6218  6218 I TBLAT   : 5591747 ev_out type=0x800
+         1796946038.486  6218  6218 I TBLAT   : 5591748 ev_in type=0x8 et=5591703
+         1796946038.489  6218  6218 I TBLAT   : 5591750 a11yfocus_req
+         1796946038.497  6218  6218 I TBLAT   : 5591758 a11yfocus_done result=true
+         1796946038.498  6218  6218 I TBLAT   : 5591759 ev_out type=0x8
+         1796946038.498  6218  6218 I TBLAT   : 5591759 speak_in id=talkback_24 len=49 flush=true text=Wallpaper & style, Colors, themed icons, app grid
+         1796946038.498  6218  6218 I TBLAT   : 5591759 flush_done id=talkback_24
+         1796946038.501  6218  6218 I TBLAT   : 5591762 speak_out id=talkback_24
+         1796946038.512  6218  6218 I TBLAT   : 5591773 ev_in type=0x10000 et=5591757
+         1796946038.512  6218  6218 I TBLAT   : 5591774 ev_out type=0x10000
+         1796946038.537  6218  6218 I TBLAT   : 5591798 ev_in type=0x8000 et=5591757
+         1796946038.556  6218  6218 I TBLAT   : 5591817 ev_out type=0x8000
+         1796946038.556  6218  6218 I TBLAT   : 5591817 ev_in type=0x1000 et=5591816
+         1796946038.565  6218  6218 I TBLAT   : 5591826 ev_out type=0x1000
+         1796946038.573  6218  6218 I TBLAT   : 5591834 speak_in id=talkback_25 len=59 flush=true text=Wallpaper & style, Colors, themed icons, app grid, 12 of 26
+         1796946038.573  6218  6218 I TBLAT   : 5591834 flush_done id=talkback_25
+         1796946038.577  6218  6218 I TBLAT   : 5591838 speak_out id=talkback_25
+         1796946038.763  6218  6308 I TBLAT   : 5592024 tts_start id=talkback_25
+         1796946038.764  6218  6308 I TBLAT   : 5592025 tts_audio id=talkback_25
+         1796946040.991  6218  6218 I TBLAT   : 5594252 ev_in type=0x800 et=5594237
+         1796946040.991  6218  6218 I TBLAT   : 5594252 ev_out type=0x800
+         1796946040.991  6218  6218 I TBLAT   : 5594253 ev_in type=0x800 et=5594237
+         1796946041.018  6218  6218 I TBLAT   : 5594279 ev_out type=0x800
+         1796946041.018  6218  6218 I TBLAT   : 5594280 ev_in type=0x8 et=5594238
+         1796946041.021  6218  6218 I TBLAT   : 5594282 a11yfocus_req
+         1796946041.025  6218  6218 I TBLAT   : 5594286 a11yfocus_done result=true
+         1796946041.047  6218  6218 I TBLAT   : 5594308 ev_out type=0x8
+         1796946041.048  6218  6218 I TBLAT   : 5594309 speak_in id=talkback_26 len=32 flush=true text=Storage, 47% used - 4.23 GB free
+         1796946041.048  6218  6218 I TBLAT   : 5594309 flush_done id=talkback_26
+         1796946041.050  6218  6218 I TBLAT   : 5594311 speak_out id=talkback_26
+         1796946041.054  6218  6218 I TBLAT   : 5594315 ev_in type=0x10000 et=5594283
+         1796946041.054  6218  6218 I TBLAT   : 5594315 ev_out type=0x10000
+         1796946041.055  6218  6218 I TBLAT   : 5594317 ev_in type=0x8000 et=5594283
+         1796946041.063  6218  6218 I TBLAT   : 5594324 ev_out type=0x8000
+         1796946041.071  6218  6218 I TBLAT   : 5594332 speak_in id=talkback_27 len=42 flush=true text=Storage, 47% used - 4.23 GB free, 14 of 26
+         1796946041.071  6218  6218 I TBLAT   : 5594332 flush_done id=talkback_27
+         1796946041.076  6218  6218 I TBLAT   : 5594337 speak_out id=talkback_27
+         1796946041.077  6218  6218 I TBLAT   : 5594338 ev_in type=0x1000 et=5594337
+         1796946041.088  6218  6218 I TBLAT   : 5594350 ev_out type=0x1000
+         1796946041.291  6218  6322 I TBLAT   : 5594552 tts_audio id=talkback_27
+         1796946041.292  6218  6322 I TBLAT   : 5594553 tts_start id=talkback_27
+         1796946043.524  6218  6218 I TBLAT   : 5596785 ev_in type=0x800 et=5596768
+         1796946043.524  6218  6218 I TBLAT   : 5596785 ev_out type=0x800
+         1796946043.524  6218  6218 I TBLAT   : 5596785 ev_in type=0x800 et=5596768
+         1796946043.552  6218  6218 I TBLAT   : 5596813 ev_out type=0x800
+         1796946043.552  6218  6218 I TBLAT   : 5596813 ev_in type=0x8 et=5596768
+         1796946043.554  6218  6218 I TBLAT   : 5596815 a11yfocus_req
+         1796946043.563  6218  6218 I TBLAT   : 5596824 a11yfocus_done result=true
+         1796946043.581  6218  6218 I TBLAT   : 5596842 ev_out type=0x8
+         1796946043.581  6218  6218 I TBLAT   : 5596842 speak_in id=talkback_28 len=13 flush=true text=Battery, 100%
+         1796946043.581  6218  6218 I TBLAT   : 5596843 flush_done id=talkback_28
+         1796946043.584  6218  6218 I TBLAT   : 5596845 speak_out id=talkback_28
+         1796946043.585  6218  6218 I TBLAT   : 5596846 ev_in type=0x10000 et=5596816
+         1796946043.585  6218  6218 I TBLAT   : 5596847 ev_out type=0x10000
+         1796946043.586  6218  6218 I TBLAT   : 5596847 ev_in type=0x8000 et=5596816
+         1796946043.596  6218  6218 I TBLAT   : 5596857 ev_out type=0x8000
+         1796946043.599  6218  6218 I TBLAT   : 5596860 speak_in id=talkback_29 len=23 flush=true text=Battery, 100%, 15 of 26
+         1796946043.599  6218  6218 I TBLAT   : 5596860 flush_done id=talkback_29
+         1796946043.600  6218  6218 I TBLAT   : 5596861 speak_out id=talkback_29
+         1796946043.614  6218  6218 I TBLAT   : 5596875 ev_in type=0x1000 et=5596875
+         1796946043.639  6218  6218 I TBLAT   : 5596901 ev_out type=0x1000
+         1796946043.721  6218  6322 I TBLAT   : 5596982 tts_audio id=talkback_29
+         1796946043.721  6218  6229 I TBLAT   : 5596982 tts_start id=talkback_29
+         1796946046.041  6218  6218 I TBLAT   : 5599302 ev_in type=0x800 et=5599297
+         1796946046.041  6218  6218 I TBLAT   : 5599302 ev_out type=0x800
+         1796946046.041  6218  6218 I TBLAT   : 5599302 ev_in type=0x800 et=5599298
+         1796946046.068  6218  6218 I TBLAT   : 5599329 ev_out type=0x800
+         1796946046.068  6218  6218 I TBLAT   : 5599329 ev_in type=0x8 et=5599298
+         1796946046.075  6218  6218 I TBLAT   : 5599336 a11yfocus_req
+         1796946046.081  6218  6218 I TBLAT   : 5599341 a11yfocus_done result=true
+         1796946046.111  6218  6218 I TBLAT   : 5599372 ev_out type=0x8
+         1796946046.112  6218  6218 I TBLAT   : 5599373 speak_in id=talkback_30 len=41 flush=true text=System, Languages, gestures, time, backup
+         1796946046.113  6218  6218 I TBLAT   : 5599374 flush_done id=talkback_30
+         1796946046.116  6218  6218 I TBLAT   : 5599377 speak_out id=talkback_30
+         1796946046.119  6218  6218 I TBLAT   : 5599380 ev_in type=0x10000 et=5599341
+         1796946046.119  6218  6218 I TBLAT   : 5599380 ev_out type=0x10000
+         1796946046.120  6218  6218 I TBLAT   : 5599381 ev_in type=0x8000 et=5599341
+         1796946046.129  6218  6218 I TBLAT   : 5599390 ev_out type=0x8000
+         1796946046.133  6218  6218 I TBLAT   : 5599394 speak_in id=talkback_31 len=51 flush=true text=System, Languages, gestures, time, backup, 16 of 26
+         1796946046.133  6218  6218 I TBLAT   : 5599394 flush_done id=talkback_31
+         1796946046.135  6218  6218 I TBLAT   : 5599396 speak_out id=talkback_31
+         1796946046.140  6218  6218 I TBLAT   : 5599401 ev_in type=0x1000 et=5599400
+         1796946046.154  6218  6218 I TBLAT   : 5599415 ev_out type=0x1000
+         1796946046.340  6218  6229 I TBLAT   : 5599601 tts_start id=talkback_31
+         1796946046.344  6218  6229 I TBLAT   : 5599605 tts_audio id=talkback_31
+         1796946048.591  6218  6218 I TBLAT   : 5601852 ev_in type=0x800 et=5601833
+         1796946048.592  6218  6218 I TBLAT   : 5601853 ev_out type=0x800
+         1796946048.592  6218  6218 I TBLAT   : 5601853 ev_in type=0x800 et=5601834
+         1796946048.621  6218  6218 I TBLAT   : 5601882 ev_out type=0x800
+         1796946048.621  6218  6218 I TBLAT   : 5601882 ev_in type=0x8 et=5601834
+         1796946048.630  6218  6218 I TBLAT   : 5601891 a11yfocus_req
+         1796946048.633  6218  6218 I TBLAT   : 5601894 a11yfocus_done result=true
+         1796946048.663  6218  6218 I TBLAT   : 5601924 ev_out type=0x8
+         1796946048.665  6218  6218 I TBLAT   : 5601926 speak_in id=talkback_32 len=42 flush=true text=About emulated device, sdk_gphone64_x86_64
+         1796946048.665  6218  6218 I TBLAT   : 5601926 flush_done id=talkback_32
+         1796946048.670  6218  6218 I TBLAT   : 5601931 speak_out id=talkback_32
+         1796946048.672  6218  6218 I TBLAT   : 5601933 ev_in type=0x10000 et=5601893
+         1796946048.672  6218  6218 I TBLAT   : 5601933 ev_out type=0x10000
+         1796946048.672  6218  6218 I TBLAT   : 5601933 ev_in type=0x8000 et=5601893
+         1796946048.685  6218  6218 I TBLAT   : 5601946 ev_out type=0x8000
+         1796946048.685  6218  6218 I TBLAT   : 5601946 ev_in type=0x1000 et=5601938
+         1796946048.689  6218  6218 I TBLAT   : 5601950 ev_out type=0x1000
+         1796946048.719  6218  6218 I TBLAT   : 5601980 speak_in id=talkback_33 len=52 flush=true text=About emulated device, sdk_gphone64_x86_64, 17 of 26
+         1796946048.719  6218  6218 I TBLAT   : 5601980 flush_done id=talkback_33
+         1796946048.721  6218  6218 I TBLAT   : 5601982 speak_out id=talkback_33
+         1796946048.937  6218  6320 I TBLAT   : 5602198 tts_audio id=talkback_33
+         1796946048.937  6218  6320 I TBLAT   : 5602198 tts_start id=talkback_33
+         1796946051.127  6218  6218 I TBLAT   : 5604388 ev_in type=0x800 et=5604376
+         1796946051.127  6218  6218 I TBLAT   : 5604388 ev_out type=0x800
+         1796946051.127  6218  6218 I TBLAT   : 5604389 ev_in type=0x800 et=5604377
+         1796946051.152  6218  6218 I TBLAT   : 5604413 ev_out type=0x800
+         1796946051.152  6218  6218 I TBLAT   : 5604413 ev_in type=0x8 et=5604377
+         1796946051.155  6218  6218 I TBLAT   : 5604416 a11yfocus_req
+         1796946051.158  6218  6218 I TBLAT   : 5604420 a11yfocus_done result=true
+         1796946051.193  6218  6218 I TBLAT   : 5604454 ev_out type=0x8
+         1796946051.194  6218  6218 I TBLAT   : 5604456 speak_in id=talkback_34 len=58 flush=true text=Security & privacy, App security, device lock, permissions
+         1796946051.195  6218  6218 I TBLAT   : 5604456 flush_done id=talkback_34
+         1796946051.197  6218  6218 I TBLAT   : 5604458 speak_out id=talkback_34
+         1796946051.199  6218  6218 I TBLAT   : 5604460 ev_in type=0x10000 et=5604419
+         1796946051.199  6218  6218 I TBLAT   : 5604460 ev_out type=0x10000
+         1796946051.203  6218  6218 I TBLAT   : 5604464 ev_in type=0x8000 et=5604419
+         1796946051.206  6218  6218 I TBLAT   : 5604467 ev_out type=0x8000
+         1796946051.211  6218  6218 I TBLAT   : 5604472 speak_in id=talkback_35 len=68 flush=true text=Security & privacy, App security, device lock, permissions, 19 of 26
+         1796946051.211  6218  6218 I TBLAT   : 5604472 flush_done id=talkback_35
+         1796946051.213  6218  6218 I TBLAT   : 5604474 speak_out id=talkback_35
+         1796946051.218  6218  6218 I TBLAT   : 5604479 ev_in type=0x1000 et=5604479
+         1796946051.228  6218  6218 I TBLAT   : 5604489 ev_out type=0x1000
+         1796946051.453  6218  6322 I TBLAT   : 5604714 tts_audio id=talkback_35
+         1796946051.454  6218  6231 I TBLAT   : 5604715 tts_start id=talkback_35
+         1796946053.676  6218  6218 I TBLAT   : 5606937 ev_in type=0x800 et=5606916
+         1796946053.676  6218  6218 I TBLAT   : 5606937 ev_out type=0x800
+         1796946053.676  6218  6218 I TBLAT   : 5606937 ev_in type=0x800 et=5606917
+         1796946053.702  6218  6218 I TBLAT   : 5606963 ev_out type=0x800
+         1796946053.702  6218  6218 I TBLAT   : 5606964 ev_in type=0x8 et=5606917
+         1796946053.710  6218  6218 I TBLAT   : 5606971 a11yfocus_req
+         1796946053.711  6218  6218 I TBLAT   : 5606972 a11yfocus_done result=true
+         1796946053.746  6218  6218 I TBLAT   : 5607007 ev_out type=0x8
+         1796946053.748  6218  6218 I TBLAT   : 5607009 speak_in id=talkback_36 len=45 flush=true text=Location, On / 6 apps have access to location
+         1796946053.748  6218  6218 I TBLAT   : 5607009 flush_done id=talkback_36
+         1796946053.750  6218  6218 I TBLAT   : 5607011 speak_out id=talkback_36
+         1796946053.753  6218  6218 I TBLAT   : 5607014 ev_in type=0x10000 et=5606972
+         1796946053.753  6218  6218 I TBLAT   : 5607014 ev_out type=0x10000
+         1796946053.755  6218  6218 I TBLAT   : 5607016 ev_in type=0x8000 et=5606972
+         1796946053.767  6218  6218 I TBLAT   : 5607028 ev_out type=0x8000
+         1796946053.767  6218  6218 I TBLAT   : 5607028 ev_in type=0x1000 et=5607017
+         1796946053.785  6218  6218 I TBLAT   : 5607046 ev_out type=0x1000
+         1796946053.794  6218  6218 I TBLAT   : 5607055 speak_in id=talkback_37 len=55 flush=true text=Location, On / 6 apps have access to location, 20 of 26
+         1796946053.794  6218  6218 I TBLAT   : 5607055 flush_done id=talkback_37
+         1796946053.794  6218  6218 I TBLAT   : 5607056 speak_out id=talkback_37
+         1796946053.922  6218  6322 I TBLAT   : 5607183 tts_audio id=talkback_37
+         1796946053.928  6218  6230 I TBLAT   : 5607188 tts_start id=talkback_37
+         1796946056.212  6218  6218 I TBLAT   : 5609473 ev_in type=0x800 et=5609448
+         1796946056.213  6218  6218 I TBLAT   : 5609474 ev_out type=0x800
+         1796946056.213  6218  6218 I TBLAT   : 5609474 ev_in type=0x800 et=5609450
+         1796946056.235  6218  6218 I TBLAT   : 5609496 ev_out type=0x800
+         1796946056.235  6218  6218 I TBLAT   : 5609496 ev_in type=0x8 et=5609450
+         1796946056.239  6218  6218 I TBLAT   : 5609500 a11yfocus_req
+         1796946056.240  6218  6218 I TBLAT   : 5609502 a11yfocus_done result=true
+         1796946056.263  6218  6218 I TBLAT   : 5609524 ev_out type=0x8
+         1796946056.263  6218  6218 I TBLAT   : 5609525 speak_in id=talkback_38 len=66 flush=true text=Passwords, passkeys & accounts, Suggestions for sign-in & autofill
+         1796946056.263  6218  6218 I TBLAT   : 5609525 flush_done id=talkback_38
+         1796946056.266  6218  6218 I TBLAT   : 5609527 speak_out id=talkback_38
+         1796946056.267  6218  6218 I TBLAT   : 5609528 ev_in type=0x10000 et=5609500
+         1796946056.267  6218  6218 I TBLAT   : 5609528 ev_out type=0x10000
+         1796946056.267  6218  6218 I TBLAT   : 5609529 ev_in type=0x8000 et=5609500
+         1796946056.270  6218  6218 I TBLAT   : 5609531 ev_out type=0x8000
+         1796946056.272  6218  6218 I TBLAT   : 5609533 speak_in id=talkback_39 len=76 flush=true text=Passwords, passkeys & accounts, Suggestions for sign-in & autofill, 21 of 26
+         1796946056.272  6218  6218 I TBLAT   : 5609533 flush_done id=talkback_39
+         1796946056.272  6218  6218 I TBLAT   : 5609533 speak_out id=talkback_39
+         1796946056.295  6218  6218 I TBLAT   : 5609556 ev_in type=0x1000 et=5609550
+         1796946056.349  6218  6218 I TBLAT   : 5609610 ev_out type=0x1000
+         1796946056.516  6218  6231 I TBLAT   : 5609777 tts_audio id=talkback_39
+         1796946056.516  6218  6231 I TBLAT   : 5609778 tts_start id=talkback_39
+         1796946058.727  6218  6218 I TBLAT   : 5611988 ev_in type=0x800 et=5611978
+         1796946058.728  6218  6218 I TBLAT   : 5611989 ev_out type=0x800
+         1796946058.728  6218  6218 I TBLAT   : 5611989 ev_in type=0x800 et=5611979
+         1796946058.753  6218  6218 I TBLAT   : 5612014 ev_out type=0x800
+         1796946058.753  6218  6218 I TBLAT   : 5612014 ev_in type=0x8 et=5611979
+         1796946058.760  6218  6218 I TBLAT   : 5612021 a11yfocus_req
+         1796946058.765  6218  6218 I TBLAT   : 5612026 a11yfocus_done result=true
+         1796946058.796  6218  6218 I TBLAT   : 5612057 ev_out type=0x8
+         1796946058.797  6218  6218 I TBLAT   : 5612058 speak_in id=talkback_40 len=81 flush=true text=Digital Wellbeing & parental controls, Screen time, app timers, bedtime schedules
+         1796946058.797  6218  6218 I TBLAT   : 5612058 flush_done id=talkback_40
+         1796946058.801  6218  6218 I TBLAT   : 5612062 speak_out id=talkback_40
+         1796946058.802  6218  6218 I TBLAT   : 5612063 ev_in type=0x10000 et=5612026
+         1796946058.802  6218  6218 I TBLAT   : 5612063 ev_out type=0x10000
+         1796946058.803  6218  6218 I TBLAT   : 5612064 ev_in type=0x8000 et=5612026
+         1796946058.808  6218  6218 I TBLAT   : 5612070 ev_out type=0x8000
+         1796946058.812  6218  6218 I TBLAT   : 5612073 speak_in id=talkback_41 len=91 flush=true text=Digital Wellbeing & parental controls, Screen time, app timers, bedtime schedules, 22 of 26
+         1796946058.812  6218  6218 I TBLAT   : 5612073 flush_done id=talkback_41
+         1796946058.813  6218  6218 I TBLAT   : 5612074 speak_out id=talkback_41
+         1796946058.824  6218  6218 I TBLAT   : 5612085 ev_in type=0x1000 et=5612081
+         1796946058.860  6218  6218 I TBLAT   : 5612118 ev_out type=0x1000
+         1796946059.037  6218  6230 I TBLAT   : 5612298 tts_audio id=talkback_41
+         1796946059.040  6218  6556 I TBLAT   : 5612301 tts_start id=talkback_41
+         1796946060.043  6218  6218 I TBLAT   : 5613304 ev_in type=0x800 et=5613302
+         1796946060.043  6218  6218 I TBLAT   : 5613305 ev_out type=0x800
+         1796946060.143  6218  6218 I TBLAT   : 5613404 ev_in type=0x800 et=5613403
+         1796946060.143  6218  6218 I TBLAT   : 5613404 ev_out type=0x800
+         1796946061.257  6218  6218 I TBLAT   : 5614518 ev_in type=0x800 et=5614511
+         1796946061.257  6218  6218 I TBLAT   : 5614519 ev_out type=0x800
+         1796946061.258  6218  6218 I TBLAT   : 5614519 ev_in type=0x800 et=5614512
+         1796946061.285  6218  6218 I TBLAT   : 5614546 ev_out type=0x800
+         1796946061.285  6218  6218 I TBLAT   : 5614546 ev_in type=0x8 et=5614513
+         1796946061.288  6218  6218 I TBLAT   : 5614549 a11yfocus_req
+         1796946061.289  6218  6218 I TBLAT   : 5614550 a11yfocus_done result=true
+         1796946061.295  6218  6218 I TBLAT   : 5614556 ev_out type=0x8
+         1796946061.296  6218  6218 I TBLAT   : 5614557 speak_in id=talkback_42 len=55 flush=true text=Safety & emergency, Emergency SOS, medical info, alerts
+         1796946061.296  6218  6218 I TBLAT   : 5614557 flush_done id=talkback_42
+         1796946061.302  6218  6218 I TBLAT   : 5614563 speak_out id=talkback_42
+         1796946061.308  6218  6218 I TBLAT   : 5614569 ev_in type=0x10000 et=5614550
+         1796946061.309  6218  6218 I TBLAT   : 5614570 ev_out type=0x10000
+         1796946061.314  6218  6218 I TBLAT   : 5614575 ev_in type=0x8000 et=5614550
+         1796946061.317  6218  6218 I TBLAT   : 5614578 ev_out type=0x8000
+         1796946061.320  6218  6218 I TBLAT   : 5614582 speak_in id=talkback_43 len=65 flush=true text=Safety & emergency, Emergency SOS, medical info, alerts, 23 of 26
+         1796946061.321  6218  6218 I TBLAT   : 5614582 flush_done id=talkback_43
+         1796946061.321  6218  6218 I TBLAT   : 5614582 speak_out id=talkback_43
+         1796946061.352  6218  6218 I TBLAT   : 5614613 ev_in type=0x1000 et=5614613
+         1796946061.382  6218  6218 I TBLAT   : 5614643 ev_out type=0x1000
+         1796946061.548  6218  6322 I TBLAT   : 5614809 tts_audio id=talkback_43
+         1796946061.555  6218  6322 I TBLAT   : 5614816 tts_start id=talkback_43
+         1796946063.779  6218  6218 I TBLAT   : 5617040 ev_in type=0x800 et=5617039
+         1796946063.779  6218  6218 I TBLAT   : 5617040 ev_out type=0x800
+         1796946063.862  6218  6218 I TBLAT   : 5617123 ev_in type=0x800 et=5617098
+         1796946063.862  6218  6218 I TBLAT   : 5617123 ev_out type=0x800
+         1796946063.862  6218  6218 I TBLAT   : 5617123 ev_in type=0x8 et=5617099
+         1796946063.867  6218  6218 I TBLAT   : 5617128 a11yfocus_req
+         1796946063.868  6218  6218 I TBLAT   : 5617129 a11yfocus_done result=true
+         1796946063.898  6218  6218 I TBLAT   : 5617159 ev_out type=0x8
+         1796946063.900  6218  6218 I TBLAT   : 5617161 speak_in id=talkback_44 len=81 flush=true text=Digital Wellbeing & parental controls, Screen time, app timers, bedtime schedules
+         1796946063.900  6218  6218 I TBLAT   : 5617161 flush_done id=talkback_44
+         1796946063.904  6218  6218 I TBLAT   : 5617165 speak_out id=talkback_44
+         1796946063.909  6218  6218 I TBLAT   : 5617170 ev_in type=0x10000 et=5617129
+         1796946063.909  6218  6218 I TBLAT   : 5617170 ev_out type=0x10000
+         1796946063.921  6218  6218 I TBLAT   : 5617182 ev_in type=0x8000 et=5617129
+         1796946063.930  6218  6218 I TBLAT   : 5617191 ev_out type=0x8000
+         1796946063.932  6218  6218 I TBLAT   : 5617193 speak_in id=talkback_45 len=91 flush=true text=Digital Wellbeing & parental controls, Screen time, app timers, bedtime schedules, 22 of 26
+         1796946063.932  6218  6218 I TBLAT   : 5617194 flush_done id=talkback_45
+         1796946063.935  6218  6218 I TBLAT   : 5617196 speak_out id=talkback_45
+         1796946064.179  6218  6320 I TBLAT   : 5617440 tts_audio id=talkback_45
+         1796946064.179  6218  6320 I TBLAT   : 5617441 tts_start id=talkback_45
+         1796946066.358  6218  6218 I TBLAT   : 5619619 ev_in type=0x800 et=5619606
+         1796946066.360  6218  6218 I TBLAT   : 5619621 ev_out type=0x800
+         1796946066.379  6218  6218 I TBLAT   : 5619640 ev_in type=0x8 et=5619606
+         1796946066.384  6218  6218 I TBLAT   : 5619645 a11yfocus_req
+         1796946066.385  6218  6218 I TBLAT   : 5619647 a11yfocus_done result=true
+         1796946066.415  6218  6218 I TBLAT   : 5619676 ev_out type=0x8
+         1796946066.416  6218  6218 I TBLAT   : 5619677 speak_in id=talkback_46 len=66 flush=true text=Passwords, passkeys & accounts, Suggestions for sign-in & autofill
+         1796946066.416  6218  6218 I TBLAT   : 5619677 flush_done id=talkback_46
+         1796946066.419  6218  6218 I TBLAT   : 5619680 speak_out id=talkback_46
+         1796946066.419  6218  6218 I TBLAT   : 5619680 ev_in type=0x10000 et=5619646
+         1796946066.419  6218  6218 I TBLAT   : 5619680 ev_out type=0x10000
+         1796946066.422  6218  6218 I TBLAT   : 5619683 ev_in type=0x8000 et=5619646
+         1796946066.429  6218  6218 I TBLAT   : 5619690 ev_out type=0x8000
+         1796946066.432  6218  6218 I TBLAT   : 5619693 speak_in id=talkback_47 len=76 flush=true text=Passwords, passkeys & accounts, Suggestions for sign-in & autofill, 21 of 26
+         1796946066.432  6218  6218 I TBLAT   : 5619693 flush_done id=talkback_47
+         1796946066.433  6218  6218 I TBLAT   : 5619694 speak_out id=talkback_47
+         1796946066.618  6218  6556 I TBLAT   : 5619879 tts_audio id=talkback_47
+         1796946066.620  6218  6308 I TBLAT   : 5619881 tts_start id=talkback_47
+         1796946068.890  6218  6218 I TBLAT   : 5622151 ev_in type=0x800 et=5622138
+         1796946068.890  6218  6218 I TBLAT   : 5622152 ev_out type=0x800
+         1796946068.909  6218  6218 I TBLAT   : 5622170 ev_in type=0x8 et=5622138
+         1796946068.912  6218  6218 I TBLAT   : 5622173 a11yfocus_req
+         1796946068.913  6218  6218 I TBLAT   : 5622175 a11yfocus_done result=true
+         1796946068.950  6218  6218 I TBLAT   : 5622211 ev_out type=0x8
+         1796946068.950  6218  6218 I TBLAT   : 5622211 speak_in id=talkback_48 len=45 flush=true text=Location, On / 6 apps have access to location
+         1796946068.950  6218  6218 I TBLAT   : 5622212 flush_done id=talkback_48
+         1796946068.952  6218  6218 I TBLAT   : 5622214 speak_out id=talkback_48
+         1796946068.953  6218  6218 I TBLAT   : 5622214 ev_in type=0x10000 et=5622174
+         1796946068.954  6218  6218 I TBLAT   : 5622215 ev_out type=0x10000
+         1796946068.959  6218  6218 I TBLAT   : 5622220 ev_in type=0x8000 et=5622174
+         1796946068.964  6218  6218 I TBLAT   : 5622225 ev_out type=0x8000
+         1796946068.968  6218  6218 I TBLAT   : 5622229 speak_in id=talkback_49 len=55 flush=true text=Location, On / 6 apps have access to location, 20 of 26
+         1796946068.968  6218  6218 I TBLAT   : 5622229 flush_done id=talkback_49
+         1796946068.983  6218  6218 I TBLAT   : 5622244 speak_out id=talkback_49
+         1796946069.149  6218  6230 I TBLAT   : 5622410 tts_audio id=talkback_49
+         1796946069.151  6218  6237 I TBLAT   : 5622412 tts_start id=talkback_49
+         1796946071.441  6218  6218 I TBLAT   : 5624702 ev_in type=0x800 et=5624688
+         1796946071.445  6218  6218 I TBLAT   : 5624706 ev_out type=0x800
+         1796946071.463  6218  6218 I TBLAT   : 5624724 ev_in type=0x8 et=5624689
+         1796946071.467  6218  6218 I TBLAT   : 5624728 a11yfocus_req
+         1796946071.468  6218  6218 I TBLAT   : 5624730 a11yfocus_done result=true
+         1796946071.480  6218  6218 I TBLAT   : 5624741 ev_out type=0x8
+         1796946071.482  6218  6218 I TBLAT   : 5624743 speak_in id=talkback_50 len=58 flush=true text=Security & privacy, App security, device lock, permissions
+         1796946071.482  6218  6218 I TBLAT   : 5624743 flush_done id=talkback_50
+         1796946071.485  6218  6218 I TBLAT   : 5624746 speak_out id=talkback_50
+         1796946071.485  6218  6218 I TBLAT   : 5624746 ev_in type=0x10000 et=5624729
+         1796946071.485  6218  6218 I TBLAT   : 5624746 ev_out type=0x10000
+         1796946071.498  6218  6218 I TBLAT   : 5624759 ev_in type=0x8000 et=5624729
+         1796946071.501  6218  6218 I TBLAT   : 5624762 ev_out type=0x8000
+         1796946071.509  6218  6218 I TBLAT   : 5624770 speak_in id=talkback_51 len=68 flush=true text=Security & privacy, App security, device lock, permissions, 19 of 26
+         1796946071.509  6218  6218 I TBLAT   : 5624770 flush_done id=talkback_51
+         1796946071.510  6218  6218 I TBLAT   : 5624771 speak_out id=talkback_51
+         1796946071.719  6218  6556 I TBLAT   : 5624980 tts_audio id=talkback_51
+         1796946071.724  6218  6556 I TBLAT   : 5624985 tts_start id=talkback_51
+         1796946073.977  6218  6218 I TBLAT   : 5627238 ev_in type=0x800 et=5627229
+         1796946073.977  6218  6218 I TBLAT   : 5627239 ev_out type=0x800
+         1796946073.995  6218  6218 I TBLAT   : 5627256 ev_in type=0x8 et=5627229
+         1796946074.001  6218  6218 I TBLAT   : 5627262 a11yfocus_req
+         1796946074.002  6218  6218 I TBLAT   : 5627263 a11yfocus_done result=true
+         1796946074.029  6218  6218 I TBLAT   : 5627290 ev_out type=0x8
+         1796946074.031  6218  6218 I TBLAT   : 5627293 speak_in id=talkback_52 len=42 flush=true text=About emulated device, sdk_gphone64_x86_64
+         1796946074.032  6218  6218 I TBLAT   : 5627293 flush_done id=talkback_52
+         1796946074.036  6218  6218 I TBLAT   : 5627297 speak_out id=talkback_52
+         1796946074.037  6218  6218 I TBLAT   : 5627298 ev_in type=0x10000 et=5627262
+         1796946074.037  6218  6218 I TBLAT   : 5627299 ev_out type=0x10000
+         1796946074.037  6218  6218 I TBLAT   : 5627299 ev_in type=0x8000 et=5627263
+         1796946074.048  6218  6218 I TBLAT   : 5627309 ev_out type=0x8000
+         1796946074.055  6218  6218 I TBLAT   : 5627316 speak_in id=talkback_53 len=52 flush=true text=About emulated device, sdk_gphone64_x86_64, 17 of 26
+         1796946074.055  6218  6218 I TBLAT   : 5627316 flush_done id=talkback_53
+         1796946074.066  6218  6218 I TBLAT   : 5627327 speak_out id=talkback_53
+         1796946074.324  6218  6556 I TBLAT   : 5627585 tts_audio id=talkback_53
+         1796946074.324  6218  6752 I TBLAT   : 5627585 tts_start id=talkback_53

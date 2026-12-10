@@ -1,0 +1,110 @@
+(not logged)  AudioPlaybackConfiguration piid:63 deviceIds:[] type:android.media.SoundPool u/pid:1000/643 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+  AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10185/901 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+  AudioPlaybackConfiguration piid:1503 deviceIds:[] type:android.media.SoundPool u/pid:10217/20495 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_MUSIC flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+  AudioPlaybackConfiguration piid:1607 deviceIds:[2] type:android.media.AudioTrack u/pid:10152/20510 state:started attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:2385 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+  ducked players piids:
+  faded out players piids:
+  muted player piids due to call/ring:
+  muted players (piids) awaiting device connection:
+  current piid to portId map:
+  piid: 1607 portId: 262
+12-10 19:31:44:161 player piid:1519 event:started
+12-10 19:31:44:171 player piid:1519 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:31:44:201 player piid:1519 event:device updated deviceIds:[2]
+12-10 19:31:45:854 player piid:1519 event:stopped
+12-10 19:31:45:855 releasing player piid:1519, uid:10152
+12-10 19:32:43:834 player piid:1503 event:started
+12-10 19:32:44:237 new player piid:1527 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2257
+12-10 19:32:44:239 port updated portId:[246] mapped to player piid:1527
+12-10 19:32:44:239 player piid:1527 event:started
+12-10 19:32:44:251 player piid:1527 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:32:44:263 player piid:1527 event:device updated deviceIds:[2]
+12-10 19:32:45:096 player piid:1527 event:stopped
+12-10 19:32:45:103 releasing player piid:1527, uid:10152
+12-10 19:32:45:243 new player piid:1535 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2265
+12-10 19:32:45:244 port updated portId:[247] mapped to player piid:1535
+12-10 19:32:45:245 player piid:1535 event:started
+12-10 19:32:45:248 player piid:1535 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:32:45:253 player piid:1535 event:device updated deviceIds:[2]
+12-10 19:32:45:286 player piid:1503 event:started
+12-10 19:32:46:388 player piid:1535 event:stopped
+12-10 19:32:46:389 releasing player piid:1535, uid:10152
+12-10 19:32:46:867 new player piid:1543 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2281
+12-10 19:32:46:867 port updated portId:[249] mapped to player piid:1543
+12-10 19:32:46:868 player piid:1543 event:started
+12-10 19:32:46:870 player piid:1543 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:32:46:884 player piid:1543 event:device updated deviceIds:[2]
+12-10 19:32:48:388 player piid:1543 event:stopped
+12-10 19:32:48:395 releasing player piid:1543, uid:10152
+12-10 19:32:51:061 player piid:1503 event:started
+12-10 19:32:51:225 new player piid:1551 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2297
+12-10 19:32:51:226 port updated portId:[251] mapped to player piid:1551
+12-10 19:32:51:227 player piid:1551 event:started
+12-10 19:32:51:230 player piid:1551 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:32:51:239 player piid:1551 event:device updated deviceIds:[2]
+12-10 19:32:56:033 player piid:1503 event:started
+12-10 19:32:56:036 player piid:1551 event:stopped
+12-10 19:32:56:140 player piid:1551 event:stopped
+12-10 19:32:56:141 releasing player piid:1551, uid:10152
+12-10 19:32:56:172 new player piid:1559 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2313
+12-10 19:32:56:172 port updated portId:[253] mapped to player piid:1559
+12-10 19:32:56:173 player piid:1559 event:started
+12-10 19:32:56:176 player piid:1559 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:32:56:183 player piid:1559 event:device updated deviceIds:[2]
+12-10 19:32:58:577 player piid:1503 event:started
+12-10 19:32:58:579 player piid:1559 event:stopped
+12-10 19:32:58:581 player piid:1559 event:stopped
+12-10 19:32:58:581 releasing player piid:1559, uid:10152
+12-10 19:32:58:678 new player piid:1567 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2321
+12-10 19:32:58:682 port updated portId:[254] mapped to player piid:1567
+12-10 19:32:58:685 player piid:1567 event:started
+12-10 19:32:58:686 player piid:1567 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:32:58:694 player piid:1567 event:device updated deviceIds:[2]
+12-10 19:33:01:134 player piid:1503 event:started
+12-10 19:33:01:144 player piid:1567 event:stopped
+12-10 19:33:01:145 player piid:1567 event:stopped
+12-10 19:33:01:145 releasing player piid:1567, uid:10152
+12-10 19:33:01:253 new player piid:1575 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2329
+12-10 19:33:01:253 port updated portId:[255] mapped to player piid:1575
+12-10 19:33:01:261 player piid:1575 event:started
+12-10 19:33:01:268 player piid:1575 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:33:01:278 player piid:1575 event:device updated deviceIds:[2]
+12-10 19:33:03:665 player piid:1503 event:started
+12-10 19:33:03:668 player piid:1575 event:stopped
+12-10 19:33:03:668 player piid:1575 event:stopped
+12-10 19:33:03:668 releasing player piid:1575, uid:10152
+12-10 19:33:03:781 new player piid:1583 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2337
+12-10 19:33:03:790 port updated portId:[256] mapped to player piid:1583
+12-10 19:33:03:796 player piid:1583 event:started
+12-10 19:33:03:797 player piid:1583 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:33:03:800 player piid:1583 event:device updated deviceIds:[2]
+12-10 19:33:06:199 player piid:1503 event:started
+12-10 19:33:06:201 player piid:1583 event:stopped
+12-10 19:33:06:202 player piid:1583 event:stopped
+12-10 19:33:06:202 player piid:1583 event:stopped
+12-10 19:33:06:202 releasing player piid:1583, uid:10152
+12-10 19:33:06:279 new player piid:1591 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2345
+12-10 19:33:06:279 port updated portId:[257] mapped to player piid:1591
+12-10 19:33:06:286 player piid:1591 event:started
+12-10 19:33:06:288 player piid:1591 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:33:06:296 player piid:1591 event:device updated deviceIds:[2]
+12-10 19:33:08:753 player piid:1503 event:started
+12-10 19:33:08:754 player piid:1591 event:stopped
+12-10 19:33:08:754 player piid:1591 event:stopped
+12-10 19:33:08:754 releasing player piid:1591, uid:10152
+12-10 19:33:08:878 new player piid:1599 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2353
+12-10 19:33:08:879 port updated portId:[258] mapped to player piid:1599
+12-10 19:33:08:880 player piid:1599 event:started
+12-10 19:33:08:883 player piid:1599 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:33:08:885 player piid:1599 event:device updated deviceIds:[2]
+12-10 19:33:08:961 player piid:1503 event:started
+12-10 19:33:11:299 player piid:1503 event:started
+12-10 19:33:11:302 player piid:1599 event:stopped
+12-10 19:33:11:304 player piid:1599 event:stopped
+12-10 19:33:11:304 releasing player piid:1599, uid:10152
+12-10 19:33:11:335 player piid:1503 event:started
+12-10 19:33:11:433 new player piid:1607 uid/pid:10152/20510 package:com.google.android.tts type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:2385
+12-10 19:33:11:433 port updated portId:[262] mapped to player piid:1607
+12-10 19:33:11:441 player piid:1607 event:started
+12-10 19:33:11:443 player piid:1607 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=24000}
+12-10 19:33:11:456 player piid:1607 event:device updated deviceIds:[2]
