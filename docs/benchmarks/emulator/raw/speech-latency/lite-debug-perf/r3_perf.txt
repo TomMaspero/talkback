@@ -1,0 +1,538 @@
+SERVICE com.android.talkback/com.google.android.marvin.talkback.TalkBackService a092f9b pid=15387 user=0
+  Client:
+    nothing to dump
+    ============ Talkback Service Dump: args=perf_metrics ============
+    displayLabelToStats()
+      TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FRAMEWORK
+        missing=0, count=48, mean=117ms, stdDev=132.35048561175236ms, median=51ms, 90th percentile=330ms, 99th percentile=584ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          ####### 4count for 16-32ms
+          ######################################### 23count for 32-64ms
+          ############# 7count for 64-128ms
+          ############## 8count for 128-256ms
+          ####### 4count for 256-512ms
+          #### 2count for 512-1024ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_FRAMEWORK
+        missing=0, count=24, mean=85ms, stdDev=93.92224916860161ms, median=38ms, 90th percentile=230ms, 99th percentile=388ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          ###### 1count for 4-8ms
+          # 0count for 8-16ms
+          #################################### 7count for 16-32ms
+          ######################################### 8count for 32-64ms
+          ########### 2count for 64-128ms
+          ##################### 4count for 128-256ms
+          ########### 2count for 256-512ms
+
+      TYPE_VIEW_FOCUSED-STAGE_FRAMEWORK
+        missing=0, count=25, mean=97ms, stdDev=114.9036744408115ms, median=41ms, 90th percentile=253ms, 99th percentile=503ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          #################################### 8count for 16-32ms
+          ######################################### 9count for 32-64ms
+          ##### 1count for 64-128ms
+          ####################### 5count for 128-256ms
+          ######### 2count for 256-512ms
+
+      TYPE_VIEW_SCROLLED-STAGE_FRAMEWORK
+        missing=0, count=13, mean=142ms, stdDev=135.19466569778592ms, median=125ms, 90th percentile=359ms, 99th percentile=426ms
+      distribution=
+          # 0count for 0-0ms
+          ########################### 2count for 1-2ms
+          ############## 1count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          ############## 1count for 16-32ms
+          ############## 1count for 32-64ms
+          ########################### 2count for 64-128ms
+          ######################################### 3count for 128-256ms
+          ######################################### 3count for 256-512ms
+
+      TYPE_WINDOWS_CHANGED-STAGE_FRAMEWORK
+        missing=0, count=8, mean=628ms, stdDev=481.51114667783133ms, median=781ms, 90th percentile=1120ms, 99th percentile=1120ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          ############## 1count for 4-8ms
+          ############## 1count for 8-16ms
+          # 0count for 16-32ms
+          ############## 1count for 32-64ms
+          # 0count for 64-128ms
+          # 0count for 128-256ms
+          # 0count for 256-512ms
+          ########################### 2count for 512-1024ms
+          ######################################### 3count for 1024-2048ms
+
+      TYPE_WINDOW_CONTENT_CHANGED-STAGE_FRAMEWORK
+        missing=0, count=47, mean=120ms, stdDev=175.36416226518884ms, median=27ms, 90th percentile=374ms, 99th percentile=873ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          #### 1count for 2-4ms
+          ########### 3count for 4-8ms
+          ######################################### 12count for 8-16ms
+          ################################## 10count for 16-32ms
+          #### 1count for 32-64ms
+          ############## 4count for 64-128ms
+          ################################## 10count for 128-256ms
+          ############## 4count for 256-512ms
+          ####### 2count for 512-1024ms
+
+      TYPE_WINDOW_STATE_CHANGED-STAGE_FRAMEWORK
+        missing=0, count=3, mean=831ms, stdDev=240.62557359238986ms, median=877ms, 90th percentile=1100ms, 99th percentile=1100ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          # 0count for 128-256ms
+      # 0count for 256-512ms
+          ######################################### 2count for 512-1024ms
+          ##################### 1count for 1024-2048ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_INLINE_HANDLING
+        missing=24, count=24, mean=42ms, stdDev=81.2072857808269ms, median=15ms, 90th percentile=78ms, 99th percentile=343ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          ########################### 4count for 2-4ms
+          ##################### 3count for 4-8ms
+          ################################## 5count for 8-16ms
+          ######################################### 6count for 16-32ms
+          ##################### 3count for 32-64ms
+          ####### 1count for 64-128ms
+          # 0count for 128-256ms
+          ############## 2count for 256-512ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_INLINE_HANDLING
+        missing=0, count=24, mean=0ms, stdDev=0.6236095644623235ms, median=0ms, 90th percentile=0ms, 99th percentile=3ms
+      distribution=
+          ######################################### 22count for 0-0ms
+          ## 1count for 1-2ms
+          ## 1count for 2-4ms
+
+      TYPE_VIEW_FOCUSED-STAGE_INLINE_HANDLING
+        missing=0, count=25, mean=59ms, stdDev=57.235569360319985ms, median=40ms, 90th percentile=172ms, 99th percentile=234ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          #### 1count for 2-4ms
+          # 0count for 4-8ms
+          ####### 2count for 8-16ms
+          ################# 5count for 16-32ms
+          ######################################### 12count for 32-64ms
+          ####### 2count for 64-128ms
+          ########### 3count for 128-256ms
+
+      TYPE_VIEW_SCROLLED-STAGE_INLINE_HANDLING
+        missing=0, count=13, mean=37ms, stdDev=43.44049865133828ms, median=19ms, 90th percentile=74ms, 99th percentile=163ms
+      distribution=
+          ########### 1count for 0-0ms
+          # 0count for 1-2ms
+          ########### 1count for 2-4ms
+          # 0count for 4-8ms
+          ######################################### 4count for 8-16ms
+          ##################### 2count for 16-32ms
+          ##################### 2count for 32-64ms
+          ##################### 2count for 64-128ms
+          ########### 1count for 128-256ms
+
+      TYPE_WINDOWS_CHANGED-STAGE_INLINE_HANDLING
+        missing=0, count=8, mean=2ms, stdDev=3.8078865529319543ms, median=0ms, 90th percentile=10ms, 99th percentile=10ms
+      distribution=
+          ######################################### 4count for 0-0ms
+          ##################### 2count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          ##################### 2count for 8-16ms
+
+      TYPE_WINDOW_CONTENT_CHANGED-STAGE_INLINE_HANDLING
+        missing=0, count=47, mean=39ms, stdDev=112.47812321872506ms, median=4ms, 90th percentile=73ms, 99th percentile=652ms
+      distribution=
+          ######################################### 17count for 0-0ms
+          ############ 5count for 1-2ms
+          ### 1count for 2-4ms
+          ########## 4count for 4-8ms
+          ############ 5count for 8-16ms
+          ######## 3count for 16-32ms
+          ################# 7count for 32-64ms
+          ##### 2count for 64-128ms
+          ### 1count for 128-256ms
+          ### 1count for 256-512ms
+          ### 1count for 512-1024ms
+
+      TYPE_WINDOW_STATE_CHANGED-STAGE_INLINE_HANDLING
+        missing=0, count=3, mean=55ms, stdDev=65.8499978908293ms, median=17ms, 90th percentile=148ms, 99th percentile=148ms
+      distribution=
+          # 0count for 0-0ms
+          ######################################### 1count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          ######################################### 1count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          ######################################### 1count for 128-256ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_QUEUED
+        missing=0, count=24, mean=67ms, stdDev=143.31288613845348ms, median=10ms, 90th percentile=135ms, 99th percentile=721ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          ######################################### 10count for 4-8ms
+          ############# 3count for 8-16ms
+          ##### 1count for 16-32ms
+          ######### 2count for 32-64ms
+          ##################### 5count for 64-128ms
+          ######### 2count for 128-256ms
+          # 0count for 256-512ms
+          ##### 1count for 512-1024ms
+
+      TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_QUEUED
+        missing=1, count=24, mean=85ms, stdDev=95.71746618738574ms, median=42ms, 90th percentile=257ms, 99th percentile=413ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          ###### 1count for 8-16ms
+          ################################### 6count for 16-32ms
+          ######################################### 7count for 32-64ms
+          ################################### 6count for 64-128ms
+          ###### 1count for 128-256ms
+          ################## 3count for 256-512ms
+
+      TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_QUEUED
+        missing=6, count=1, mean=105ms, stdDev=0.0ms, median=105ms, 90th percentile=105ms, 99th percentile=105ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          ######################################### 1count for 64-128ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_HEARD
+        missing=0, count=24, mean=599ms, stdDev=595.3058373059646ms, median=255ms, 90th percentile=1642ms, 99th percentile=2132ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          ######################################### 12count for 128-256ms
+          ########### 3count for 256-512ms
+          ############## 4count for 512-1024ms
+          ############## 4count for 1024-2048ms
+          #### 1count for 2048-4096ms
+
+      TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_HEARD
+        missing=6, count=2, mean=392ms, stdDev=240.5ms, median=152ms, 90th percentile=633ms, 99th percentile=633ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          ######################################### 1count for 128-256ms
+          # 0count for 256-512ms
+          ######################################### 1count for 512-1024ms
+
+      TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_HEARD
+        missing=6, count=1, mean=452ms, stdDev=0.0ms, median=452ms, 90th percentile=452ms, 99th percentile=452ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          # 0count for 128-256ms
+          ######################################### 1count for 256-512ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+        missing=0, count=24, mean=531ms, stdDev=565.4535037742321ms, median=219ms, 90th percentile=1505ms, 99th percentile=2040ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          #### 1count for 64-128ms
+          ######################################### 12count for 128-256ms
+          ################# 5count for 256-512ms
+          #### 1count for 512-1024ms
+          ################# 5count for 1024-2048ms
+
+      TYPE_VIEW_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+        missing=0, count=2, mean=297ms, stdDev=268.0ms, median=29ms, 90th percentile=565ms, 99th percentile=565ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          ######################################### 1count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          # 0count for 128-256ms
+          # 0count for 256-512ms
+          ######################################### 1count for 512-1024ms
+
+      TYPE_WINDOWS_CHANGED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+        missing=0, count=1, mean=347ms, stdDev=0.0ms, median=347ms, 90th percentile=347ms, 99th percentile=347ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          # 0count for 64-128ms
+          # 0count for 128-256ms
+          ######################################### 1count for 256-512ms
+
+      TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_COMPOSED
+        missing=0, count=24, mean=18ms, stdDev=22.54959811171809ms, median=6ms, 90th percentile=46ms, 99th percentile=94ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          ########################## 5count for 2-4ms
+          ######################################### 8count for 4-8ms
+          ###### 1count for 8-16ms
+          #################################### 7count for 16-32ms
+          ###### 1count for 32-64ms
+          ########### 2count for 64-128ms
+
+      TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_COMPOSED
+        missing=0, count=24, mean=83ms, stdDev=93.17322576792112ms, median=42ms, 90th percentile=254ms, 99th percentile=402ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          ###### 1count for 8-16ms
+          ################################### 6count for 16-32ms
+          ######################################### 7count for 32-64ms
+          ################################### 6count for 64-128ms
+          ############ 2count for 128-256ms
+          ############ 2count for 256-512ms
+
+      TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_COMPOSED
+        missing=0, count=1, mean=85ms, stdDev=0.0ms, median=85ms, 90th percentile=85ms, 99th percentile=85ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          # 0count for 4-8ms
+          # 0count for 8-16ms
+          # 0count for 16-32ms
+          # 0count for 32-64ms
+          ######################################### 1count for 64-128ms
+
+      TYPE_VIEW_FOCUSED-STAGE_ACTION_PERFORMED
+        missing=0, count=23, mean=21ms, stdDev=26.81604350078357ms, median=10ms, 90th percentile=75ms, 99th percentile=101ms
+      distribution=
+          # 0count for 0-0ms
+          # 0count for 1-2ms
+          # 0count for 2-4ms
+          ################################ 7count for 4-8ms
+          ######################################### 9count for 8-16ms
+          ############## 3count for 16-32ms
+          ##### 1count for 32-64ms
+          ############## 3count for 64-128ms
+
+    displayStatToLabelCompare()
+      missing
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FRAMEWORK
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_FRAMEWORK
+      # 0 for TYPE_VIEW_FOCUSED-STAGE_FRAMEWORK
+      # 0 for TYPE_VIEW_SCROLLED-STAGE_FRAMEWORK
+      # 0 for TYPE_WINDOWS_CHANGED-STAGE_FRAMEWORK
+      # 0 for TYPE_WINDOW_CONTENT_CHANGED-STAGE_FRAMEWORK
+      # 0 for TYPE_WINDOW_STATE_CHANGED-STAGE_FRAMEWORK
+      ######################################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_VIEW_FOCUSED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_VIEW_SCROLLED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_WINDOWS_CHANGED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_WINDOW_CONTENT_CHANGED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_WINDOW_STATE_CHANGED-STAGE_INLINE_HANDLING
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ## 1 for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ########### 6 for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_QUEUED
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_HEARD
+      ########### 6 for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_HEARD
+      ########### 6 for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_HEARD
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 0 for TYPE_VIEW_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 0 for TYPE_WINDOWS_CHANGED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 0 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      # 0 for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      # 0 for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_COMPOSED
+      # 0 for TYPE_VIEW_FOCUSED-STAGE_ACTION_PERFORMED
+
+      count
+      ######################################### 48 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FRAMEWORK
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_FRAMEWORK
+      ##################### 25 for TYPE_VIEW_FOCUSED-STAGE_FRAMEWORK
+      ########### 13 for TYPE_VIEW_SCROLLED-STAGE_FRAMEWORK
+      ####### 8 for TYPE_WINDOWS_CHANGED-STAGE_FRAMEWORK
+      ######################################## 47 for TYPE_WINDOW_CONTENT_CHANGED-STAGE_FRAMEWORK
+      ### 3 for TYPE_WINDOW_STATE_CHANGED-STAGE_FRAMEWORK
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_INLINE_HANDLING
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_INLINE_HANDLING
+      ##################### 25 for TYPE_VIEW_FOCUSED-STAGE_INLINE_HANDLING
+      ########### 13 for TYPE_VIEW_SCROLLED-STAGE_INLINE_HANDLING
+      ####### 8 for TYPE_WINDOWS_CHANGED-STAGE_INLINE_HANDLING
+      ######################################## 47 for TYPE_WINDOW_CONTENT_CHANGED-STAGE_INLINE_HANDLING
+      ### 3 for TYPE_WINDOW_STATE_CHANGED-STAGE_INLINE_HANDLING
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ##################### 24 for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_QUEUED
+      # 1 for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_QUEUED
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_HEARD
+      ## 2 for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_HEARD
+      # 1 for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_HEARD
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ## 2 for TYPE_VIEW_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 1 for TYPE_WINDOWS_CHANGED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ##################### 24 for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      ##################### 24 for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      # 1 for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_COMPOSED
+      #################### 23 for TYPE_VIEW_FOCUSED-STAGE_ACTION_PERFORMED
+
+      mean
+      ###### 117ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FRAMEWORK
+      ##### 85ms for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_FRAMEWORK
+      ##### 97ms for TYPE_VIEW_FOCUSED-STAGE_FRAMEWORK
+      ####### 142ms for TYPE_VIEW_SCROLLED-STAGE_FRAMEWORK
+      ############################### 628ms for TYPE_WINDOWS_CHANGED-STAGE_FRAMEWORK
+      ###### 120ms for TYPE_WINDOW_CONTENT_CHANGED-STAGE_FRAMEWORK
+      ######################################### 831ms for TYPE_WINDOW_STATE_CHANGED-STAGE_FRAMEWORK
+      ### 42ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_INLINE_HANDLING
+      # 0ms for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_INLINE_HANDLING
+      ### 59ms for TYPE_VIEW_FOCUSED-STAGE_INLINE_HANDLING
+      ## 37ms for TYPE_VIEW_SCROLLED-STAGE_INLINE_HANDLING
+      # 2ms for TYPE_WINDOWS_CHANGED-STAGE_INLINE_HANDLING
+      ## 39ms for TYPE_WINDOW_CONTENT_CHANGED-STAGE_INLINE_HANDLING
+      ### 55ms for TYPE_WINDOW_STATE_CHANGED-STAGE_INLINE_HANDLING
+      #### 67ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ##### 85ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ###### 105ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_QUEUED
+      ############################# 599ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_HEARD
+      ################### 392ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_HEARD
+      ###################### 452ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_HEARD
+      ########################## 531ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ############### 297ms for TYPE_VIEW_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ################# 347ms for TYPE_WINDOWS_CHANGED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 18ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      #### 83ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      ##### 85ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_COMPOSED
+      ## 21ms for TYPE_VIEW_FOCUSED-STAGE_ACTION_PERFORMED
+
+      median
+      ### 32-64ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FRAMEWORK
+      ### 32-64ms for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_FRAMEWORK
+      ### 32-64ms for TYPE_VIEW_FOCUSED-STAGE_FRAMEWORK
+      ###### 64-128ms for TYPE_VIEW_SCROLLED-STAGE_FRAMEWORK
+      ######################################### 512-1024ms for TYPE_WINDOWS_CHANGED-STAGE_FRAMEWORK
+      ## 16-32ms for TYPE_WINDOW_CONTENT_CHANGED-STAGE_FRAMEWORK
+      ######################################### 512-1024ms for TYPE_WINDOW_STATE_CHANGED-STAGE_FRAMEWORK
+      # 8-16ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_INLINE_HANDLING
+      # 0-0ms for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_INLINE_HANDLING
+      ### 32-64ms for TYPE_VIEW_FOCUSED-STAGE_INLINE_HANDLING
+      # 8-16ms for TYPE_VIEW_SCROLLED-STAGE_INLINE_HANDLING
+      # 0-0ms for TYPE_WINDOWS_CHANGED-STAGE_INLINE_HANDLING
+      # 2-4ms for TYPE_WINDOW_CONTENT_CHANGED-STAGE_INLINE_HANDLING
+      # 1-2ms for TYPE_WINDOW_STATE_CHANGED-STAGE_INLINE_HANDLING
+      # 8-16ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ### 32-64ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_QUEUED
+      # 0-0ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_QUEUED
+      ########### 128-256ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_HEARD
+      ########### 128-256ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_HEARD
+      # 0-0ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_HEARD
+      ########### 128-256ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ## 16-32ms for TYPE_VIEW_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 0-0ms for TYPE_WINDOWS_CHANGED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 4-8ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      ### 32-64ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      # 0-0ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_COMPOSED
+      # 8-16ms for TYPE_VIEW_FOCUSED-STAGE_ACTION_PERFORMED
+
+      stddev
+      ######### 132.350479ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FRAMEWORK
+      ####### 93.922249ms for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_FRAMEWORK
+      ######## 114.903671ms for TYPE_VIEW_FOCUSED-STAGE_FRAMEWORK
+      ########## 135.194672ms for TYPE_VIEW_SCROLLED-STAGE_FRAMEWORK
+      ################################# 481.511139ms for TYPE_WINDOWS_CHANGED-STAGE_FRAMEWORK
+      ############ 175.364166ms for TYPE_WINDOW_CONTENT_CHANGED-STAGE_FRAMEWORK
+      ################# 240.625580ms for TYPE_WINDOW_STATE_CHANGED-STAGE_FRAMEWORK
+      ###### 81.207283ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_INLINE_HANDLING
+      # 0.623610ms for TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED-STAGE_INLINE_HANDLING
+      #### 57.235569ms for TYPE_VIEW_FOCUSED-STAGE_INLINE_HANDLING
+      ### 43.440498ms for TYPE_VIEW_SCROLLED-STAGE_INLINE_HANDLING
+      # 3.807887ms for TYPE_WINDOWS_CHANGED-STAGE_INLINE_HANDLING
+      ######## 112.478127ms for TYPE_WINDOW_CONTENT_CHANGED-STAGE_INLINE_HANDLING
+      ##### 65.849998ms for TYPE_WINDOW_STATE_CHANGED-STAGE_INLINE_HANDLING
+      ########## 143.312881ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_QUEUED
+      ####### 95.717468ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_QUEUED
+      # 0ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_QUEUED
+      ######################################### 595.305847ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_HEARD
+      ################# 240.500000ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_HEARD
+      # 0ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_HEARD
+      ###################################### 565.453491ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ################### 268ms for TYPE_VIEW_FOCUSED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      # 0ms for TYPE_WINDOWS_CHANGED-STAGE_BETWEEN_FEEDBACK_QUEUED_AND_FEEDBACK_HEARD
+      ## 22.549599ms for TYPE_VIEW_ACCESSIBILITY_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      ####### 93.173225ms for TYPE_VIEW_FOCUSED-STAGE_FEEDBACK_COMPOSED
+      # 0ms for TYPE_WINDOWS_CHANGED-STAGE_FEEDBACK_COMPOSED
+      ## 26.816044ms for TYPE_VIEW_FOCUSED-STAGE_ACTION_PERFORMED
+
+    displayAllEventStats()
+        missing=0, count=168, mean=149ms, stdDev=225.99287327223678ms, median=48ms, 90th percentile=407ms, 99th percentile=1120ms
+      distribution=
+          # 0count for 0-0ms
+          ## 2count for 1-2ms
+          ## 2count for 2-4ms
+          ##### 5count for 4-8ms
+          ############# 13count for 8-16ms
+          ############################ 30count for 16-32ms
+          ######################################### 43count for 32-64ms
+          ############### 16count for 64-128ms
+          ############################ 30count for 128-256ms
+          ############## 15count for 256-512ms
+          ######## 8count for 512-1024ms
+          #### 4count for 1024-2048ms
+
+    displayGestureDetectionStats()

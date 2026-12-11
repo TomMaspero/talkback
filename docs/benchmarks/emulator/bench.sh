@@ -19,8 +19,15 @@ for r in $(seq 1 $runs); do
   echo "rest_pss $(pss)" >> $OUT/r${r}.txt
   c1=$(cpu); echo "cpu_before $c1" >> $OUT/r${r}.txt
   $A shell rm -f /data/local/tmp/audio_*.txt
+  # Optional (#13): PERF_SERVICE=<component> clears TalkBack's Performance stats before the
+  # session and saves them after it (debug build with pref_performance_stats on: perfprefs.sh).
+  [ -n "$PERF_SERVICE" ] && $A shell dumpsys activity service $PERF_SERVICE clear_perf_metrics > /dev/null
+  [ -n "$LOGCAT_TAGS" ] && $A logcat -c
   $A shell sh /data/local/tmp/nav.sh /data/local/tmp/gestures.txt
   sleep 5
+  [ -n "$PERF_SERVICE" ] && $A shell dumpsys activity service $PERF_SERVICE perf_metrics > $OUT/r${r}_perf.txt
+  # Optional (#13): LOGCAT_TAGS="TBLAT:I" saves those logcat tags of the session (epoch times).
+  [ -n "$LOGCAT_TAGS" ] && $A logcat -d -v epoch -s $LOGCAT_TAGS > $OUT/r${r}_logcat.txt
   c2=$(cpu); echo "cpu_after $c2" >> $OUT/r${r}.txt
   echo "after_pss $(pss)" >> $OUT/r${r}.txt
   $A shell dumpsys meminfo $pkg > $OUT/r${r}_meminfo.txt
